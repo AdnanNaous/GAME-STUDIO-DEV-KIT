@@ -1,10 +1,24 @@
+# v2.9.2 — visual application and evidence gate
+
+- Staged camera comparisons, same-view atmospheric checks, character turntable/motion, art-directed UI and world quality.
+- Installed skills require source paths and runtime application proof; visual review and packaged-build identity are required.
+- 15/15 structural gate tests passed; actual images, play and target hardware still require review.
+
+# v2.9.1 — engine identity and onboarding
+
+- 29 engine/framework profiles; conservative detection of native project markers, package dependencies and app wrappers.
+- Project-local durable lock, version drift/conflict checks, explicit migration planning and engine-aware skill routes.
+- Official vendor install guidance; third-party skill provenance remains separate. No bundled engine binary or claim of testing all engines.
+- 23 isolated engine detection, version and lock tests. Existing library unchanged.
+
 # v2.9 — navigable full edition
 
 - One full ZIP, previous library preserved unchanged under library/.
 - Root start, compact task cards, bounded skill and asset retrieval, explicit rights scope.
-- Eight deterministic bounded traversal scenarios; 9 router tests and 17 locator tests plus 14 real catalog checks.
+- Eight deterministic bounded traversal scenarios; 10 router tests and 17 locator tests plus 14 real catalog checks.
 - Real playable offline Lantern Courier case study: 13 game tests and two actual Chromium keyboard playthroughs, including victory, settings and pause; zero page errors or remote requests during final run.
 - Prior releases: [library changelog](library/CHANGELOG.md).
+- Independent bounded worker reviewed a village streaming task; addressed actual navigation friction.
 
 ## v2.8 (2026-12-22)
 - Production/installation lifecycle, local consent and privacy, mod support, credits, repository maintenance; new 29-test lifecycle lab.

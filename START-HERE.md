@@ -1,6 +1,6 @@
 # Start here
 
-Download the full release ZIP from the README and extract it next to your game. The root START-HERE.md is the active entry point; all paths below refer to the extracted archive, not this GitHub landing page.
+Download and extract the full ZIP next to your game. Paths below refer to the extracted archive, not this GitHub landing page.
 
 # GAME STUDIO DEV KIT — Start here
 
@@ -27,7 +27,10 @@ Do not let a library reference override the game, user permission or safety. Res
 
 A larger capable model may coordinate several independent tasks, but each worker still uses a bounded task card and relevant sources. Escalate a genuinely difficult architectural, art or cross-system decision instead of widening every task. See `SMALL-AGENT-PROTOCOL.md`.
 
-## 3. Find the minimum suitable material
+## 3. Engine continuity first — required
+Check the actual game project with `python engine_guard.py check --project PROJECT`. [ENGINE-CONTINUITY.md](ENGINE-CONTINUITY.md) explains 29 supported discovery/onboarding paths, engine identity lock, official installation and migration. If continuing, record the detected engine/version in the project with `python engine_guard.py lock --project PROJECT`; it will never overwrite a previous lock. For a new game select based on requirements and record it once. Use `python engine_guard.py onboard --project PROJECT` for selected official install and skill candidates. A browser demo is not the default engine.
+
+## 4. Find the minimum suitable material
 
 Extract the ZIP beside the project, not over it. Look up one focused skill and a few matching assets using the offline managers:
 
@@ -37,10 +40,14 @@ python studio_route.py excerpt library/skills/NAME/SKILL.md --limit 4000
 python navigation/locator.py find "wood" --catalog full --limit 5
 ```
 
+Natural-language tasks are mapped to a supported task key (for example village fog/streaming -> world; weapon hit sparks -> vfx). Run `python studio_route.py profiles` to see valid keys. For assets, try a precise noun (hut, tree, rock) or filename; fog may require engine settings, not an asset. Read the root task card directly or use `python studio_route.py excerpt TASK-CARD.md --limit 3000`.
+
 Use an actual returned skill name in place of NAME; adapt engine, genre and task to the actual game. Read the real skill entrypoint and relevant license/compatibility, then optionally run the installer with `--skill EXACT-NAME --reviewed --dry-run` before actual copy; choose one active host. No need to install all 422 skills. A copy is not proof you used a skill. Files in the archive are candidates, not automatically final game art. Verify rights, import, fit, and runtime. Do not execute untrusted upstream scripts.
 
-## 4. Build, prove, hand off
+## 5. Build, prove, hand off
 
 Work on a narrow reversible slice. Run project tests and natural player input on the real game; for visual work compare same camera and actual motion; for performance record exact hardware/settings and measured timings. Unit tests, simulations, concept images, asset counts and package size have limited scope; do not call them a playable game or hardware validation.
 
 Keep previous working build and saves. Record exact changes, evidence, blockers, next task and known limitations in the handoff. Ship only a verified, authorized coherent version. Reuse the core library on subsequent tasks: **see INDEX.md to browse everything, not to load everything into context.**
+
+For visual tasks, use [Visual quality gate](VISUAL-QUALITY-GATE.md). Prove changed scene, model, motion, UI and applied skill evidence, not merely installation. Extracted ZIP contains the validator and evidence template.
