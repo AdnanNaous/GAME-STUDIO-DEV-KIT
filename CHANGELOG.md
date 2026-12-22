@@ -1,5 +1,7 @@
 # v3.2 — Adaptive studio production, fidelity and player experience
 
+- Searchable technique dictionary: 127 distinct techniques across 12 domains, use/verify notes, dependency-free keyword lookup with nine passing tests. Designed for flexible composition rather than forced styles.
+
 - Game sense and playable quality: real emotional design, meaningful agency/pacing, feedback, authored places, prototype vs release evidence and practical playtest. Includes recent creator interviews and an escape-game example; separates actual technical completion from player experience approval.
 
 - High-fidelity production pipeline with independent mesh, motion, visual style and frame-rate decisions; photoreal, bodycam, retro, high/low-poly, hybrid and isometric pathways; engine adapter references and event-synchronized audio/VFX.
