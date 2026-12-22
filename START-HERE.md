@@ -56,3 +56,5 @@ For visual tasks, use [Visual quality gate](VISUAL-QUALITY-GATE.md). Prove chang
 For substantial development, use [BRICK-BY-BRICK.md](BRICK-BY-BRICK.md): derive one complete player experience from the user's actual game, finish and verify it before extending the world. Keep a project-local ledger and preserve the current engine, canon, saves and release evidence.
 
 For 3D tasks: use [Blender mesh quality](BLENDER-MESH-QUALITY.md) to preserve requested high-poly detail and audit geometry before import. No arbitrary low-face budget.
+
+For cinematic, environment, stylized shader and weather work: [Cinematic world and stylized art](CINEMATIC-WORLD-AND-STYLIZED-ART.md), including six time-coded film studies and a runnable original Blender lab. Read the relevant route only.

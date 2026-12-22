@@ -1,3 +1,8 @@
+# Unreleased — Cinematic world and stylized production
+
+- Six distinct visual reference studies, including geographic scene construction, stylized shading and animation, diegetic narrative, weather lighting, and cinematic transitions. Originals are not redistributed.
+- Original runnable Blender diorama example verified with 125 linked buildings, 320 regional trees, camera/assembly timeline, actual render and reload assertions. No claim of full animation or runtime hardware validation.
+
 # v3.1 — High-fidelity mesh production
 
 - Explicit higher poly count, dense surface detail and higher triangle density language when requested. Preserve detailed Blender masters and near-camera fidelity; use measured LODs when appropriate.
