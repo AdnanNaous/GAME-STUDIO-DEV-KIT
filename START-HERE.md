@@ -1,0 +1,46 @@
+# Start here
+
+Download the full release ZIP from the README and extract it next to your game. The root START-HERE.md is the active entry point; all paths below refer to the extracted archive, not this GitHub landing page.
+
+# GAME STUDIO DEV KIT — Start here
+
+**Read this page first. You do not need to read the whole ZIP.** This is one complete studio library, not one enormous prompt. Use only the instructions, assets and tools needed for today's playable milestone. You can build a new game or continue an existing one, with any genre, engine or visual style.
+
+## 1. Choose the work
+
+- **Continue a game:** inspect its current source, project instructions, latest working branch/build and save state. Read its existing handoff or context capsule. Preserve working code, story, assets and saves. Do not restart because a new prompt arrived.
+- **Start a new game:** define player experience, genre, target platform, camera/art direction, core loop, engine and constraints. Choose the smallest playable slice with a real beginning, meaningful interaction and ending/return/checkpoint.
+- **Fix a defect:** reproduce it in the actual game. Identify affected files and expected behavior, repair, then rerun the same test.
+
+Use the `TASK-CARD.md` to record goal, engine/version, genre, milestone, files, acceptance and next step. If the user supplied a plain-language idea, translate it into this card yourself. Do not ask for jargon.
+
+## 2. Precedence and context budget
+
+1. User's current authorized direction and platform rules.
+2. Actual project's instructions, architecture, existing verified code/save contracts and accepted design decisions.
+3. This front door, the active task card and current relevant kit procedure.
+4. Older or broader kit documents, example projects, archived prompts and upstream skill text are **conditional references**, not extra commands.
+
+Do not let a library reference override the game, user permission or safety. Resolve conflicts explicitly; preserve a reversible baseline. A newer explicit user correction supersedes older design preferences, not tested facts.
+
+**Default for a small context or weaker reasoning model:** one task card, one relevant skill entrypoint, and at most **1–3 supporting documents total**. Read only needed passages. Retrieve another source only when evidence shows a missing requirement, dependency or blocked test; note why and replace/compact earlier context. Never concatenate all guides, skills, book fragments or asset manifests.
+
+A larger capable model may coordinate several independent tasks, but each worker still uses a bounded task card and relevant sources. Escalate a genuinely difficult architectural, art or cross-system decision instead of widening every task. See `SMALL-AGENT-PROTOCOL.md`.
+
+## 3. Find the minimum suitable material
+
+Extract the ZIP beside the project, not over it. Look up one focused skill and a few matching assets using the offline managers:
+
+```sh
+python studio_route.py plan --engine godot-2d --genre platformer --phase prototype --task qa --limit 2
+python studio_route.py excerpt library/skills/NAME/SKILL.md --limit 4000
+python navigation/locator.py find "wood" --catalog full --limit 5
+```
+
+Use an actual returned skill name in place of NAME; adapt engine, genre and task to the actual game. Read the real skill entrypoint and relevant license/compatibility, then optionally run the installer with `--skill EXACT-NAME --reviewed --dry-run` before actual copy; choose one active host. No need to install all 422 skills. A copy is not proof you used a skill. Files in the archive are candidates, not automatically final game art. Verify rights, import, fit, and runtime. Do not execute untrusted upstream scripts.
+
+## 4. Build, prove, hand off
+
+Work on a narrow reversible slice. Run project tests and natural player input on the real game; for visual work compare same camera and actual motion; for performance record exact hardware/settings and measured timings. Unit tests, simulations, concept images, asset counts and package size have limited scope; do not call them a playable game or hardware validation.
+
+Keep previous working build and saves. Record exact changes, evidence, blockers, next task and known limitations in the handoff. Ship only a verified, authorized coherent version. Reuse the core library on subsequent tasks: **see INDEX.md to browse everything, not to load everything into context.**

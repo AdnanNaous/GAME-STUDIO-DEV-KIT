@@ -1,9 +1,9 @@
 # GAME STUDIO DEV KIT
 
-[![DOWNLOAD FULL GAME STUDIO DEV KIT](https://img.shields.io/badge/DOWNLOAD-FULL%20GAME%20STUDIO%20DEV%20KIT-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AdnanNaous/GAME-STUDIO-DEV-KIT/releases/latest/download/GAME-STUDIO-DEV-KIT-FULL.zip)
+[![DOWNLOAD FULL KIT](https://img.shields.io/badge/DOWNLOAD-FULL%20KIT-238636?style=for-the-badge&logo=github)](https://github.com/AdnanNaous/GAME-STUDIO-DEV-KIT/releases/latest/download/GAME-STUDIO-DEV-KIT-FULL.zip)
 
-Extract the complete ZIP, open `AAA-START-HERE.md`, and describe your game.
+One complete archive for AI-assisted game production: 422 skill folders, assets, guides and a playable example. Extract once; start with one task, not the entire library.
 
-[What's new](./CHANGELOG.md) · [Release history](https://github.com/AdnanNaous/GAME-STUDIO-DEV-KIT/releases) · [Lightweight v2.3](./GAME%20STUDIO%20DEV%20KIT.zip?raw=true)
+[Start here](START-HERE.md) · [Playable case study](CASE-STUDY.md) · [Changelog](CHANGELOG.md) · [License / notices](LICENSE.md)
 
-Created by [Adnan Naous (VC351)](https://github.com/AdnanNaous). Third-party material retains its respective license and credits.
+Created by **Adnan Naous (VC351)** — [links](https://linktr.ee/VC351).

@@ -1,4 +1,11 @@
-# Changelog
+# v2.9 — navigable full edition
+
+- One full ZIP, previous library preserved unchanged under library/.
+- Root start, compact task cards, bounded skill and asset retrieval, explicit rights scope.
+- Eight deterministic bounded traversal scenarios; 9 router tests and 17 locator tests plus 14 real catalog checks.
+- Real playable offline Lantern Courier case study: 13 game tests and two actual Chromium keyboard playthroughs, including victory, settings and pause; zero page errors or remote requests during final run.
+- Prior releases: [library changelog](library/CHANGELOG.md).
+
 ## v2.8 (2026-12-22)
 - Production/installation lifecycle, local consent and privacy, mod support, credits, repository maintenance; new 29-test lifecycle lab.
 - Searchable visual gallery: 4,881 deduplicated raster core images, 375 canonical SVGs, 20 new public-domain Met artworks.
