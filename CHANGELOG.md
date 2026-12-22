@@ -1,4 +1,9 @@
-# Unreleased — Cinematic world, stylized production and player experience
+# v3.2 — Adaptive studio production, fidelity and player experience
+
+- High-fidelity production pipeline with independent mesh, motion, visual style and frame-rate decisions; photoreal, bodycam, retro, high/low-poly, hybrid and isometric pathways; engine adapter references and event-synchronized audio/VFX.
+- Executable engine-neutral feedback timeline with 13 passing tests; immediate acceptance, confirmed contacts, dedupe, phase timing and lifecycle cleanup. No runtime game integration claimed.
+- Adaptive studio operating system and persistent skill application register; no artificial creativity ceiling, production-to-release phases, durable context, Git continuity and focused worker routes.
+- Creator research with source-backed claims, gaps, original transferable prompts and official tool references; does not reconstruct unpublished exact prompts.
 
 - Player-feeling production route: deliberate responsive motion, adventure pacing, meaningful exploration, living settlements, audio and atmosphere, original art direction and measurable player-centered playtest. Generic workflow, no private project or playtester material.
 

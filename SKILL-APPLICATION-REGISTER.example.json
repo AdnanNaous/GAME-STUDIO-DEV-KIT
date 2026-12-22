@@ -1,0 +1,25 @@
+{
+  "milestone": "replace-with-project-milestone",
+  "engine": "actual locked engine/version",
+  "stage": "foundation|visual|audio|gameplay|qa|release",
+  "retrieval": {
+    "router_command": "replace with actual studio_route invocation",
+    "catalogs_reviewed": [],
+    "result_summary": "",
+    "reason_if_no_matching_skill": ""
+  },
+  "skills": [
+    {
+      "skill_path": "replace with reviewed exact SKILL.md path",
+      "version_or_commit": "",
+      "compatibility": "",
+      "source_and_license": "",
+      "activation": "installed|existing|reviewed-reference",
+      "application": "actual exact technique used",
+      "changed_project_paths": [],
+      "evidence_paths": [],
+      "verification": "pending|verified|failed"
+    }
+  ],
+  "notes": "example only; real project evidence required, not a receipt of application"
+}

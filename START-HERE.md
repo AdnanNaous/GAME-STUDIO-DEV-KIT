@@ -60,3 +60,6 @@ For 3D tasks: use [Blender mesh quality](BLENDER-MESH-QUALITY.md) to preserve re
 For cinematic, environment, stylized shader and weather work: [Cinematic world and stylized art](CINEMATIC-WORLD-AND-STYLIZED-ART.md), including six time-coded film studies and a runnable original Blender lab. Read the relevant route only.
 
 For player feedback, atmosphere, living world, game feel and pacing, route to [Player feeling into game systems](PLAYER-FEEL-AND-ADVENTURE-SYSTEMS.md). Convert subjective feelings into concrete, testable systems without sacrificing responsive controls.
+
+## Adaptive studio, serious visual production and skills
+For each applicable milestone, route and actually apply compatible skills using [Adaptive studio operating system](ADAPTIVE-STUDIO-OPERATING-SYSTEM.md) and SKILL-APPLICATION-REGISTER.example.json; retain proof across compaction. For high-fidelity art, responsive event-driven animation/VFX/audio, photo/bodycam/retro/stylized quality, use [High-fidelity studio pipeline](HIGH-FIDELITY-STUDIO-PIPELINE.md). For research and original project-adapted prompts use [Creator research and prompt lab](CREATOR-RESEARCH-AND-PROMPT-LAB.md). Scope guidance is not a ceiling on creative ambition or model capability: retrieve relevant additional sources and tools when needed, and build real verified milestones.
