@@ -22,3 +22,6 @@ Pick one existing region and gameplay loop, not an empty template or a recreated
 
 ## 4. Sessions and handoff
 One editor/project writer at a time; parallel assistants may review code, map assets, research and prepare portable content independently. Commit small coherent batches including exact version and evidence; refresh the project-local handoff. Do not commit caches, temporary Intermediate/Saved/DerivedDataCache or credentials; track source, config, original assets and binary assets with an appropriate Git LFS strategy and budget. Never publish licensed marketplace source assets automatically.
+
+## Native Unreal Engine 5.9 agent integration
+For Unreal migrations, start with the [Unreal Native Production skill](skills/unreal-native-production/SKILL.md). It links Epic's native Unreal MCP, the new Fab toolset for owned and free assets, official and community skills, relevant engine plugins, safe tool discovery and real packaging/verification. Use official native MCP first; do not install overlapping bridges or expose the unauthenticated editor endpoint. Verify the actual installed version, licenses and live editor capability before enabling any candidate.
