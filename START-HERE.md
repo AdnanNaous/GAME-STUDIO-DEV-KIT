@@ -63,3 +63,5 @@ For player feedback, atmosphere, living world, game feel and pacing, route to [P
 
 ## Adaptive studio, serious visual production and skills
 For each applicable milestone, route and actually apply compatible skills using [Adaptive studio operating system](ADAPTIVE-STUDIO-OPERATING-SYSTEM.md) and SKILL-APPLICATION-REGISTER.example.json; retain proof across compaction. For high-fidelity art, responsive event-driven animation/VFX/audio, photo/bodycam/retro/stylized quality, use [High-fidelity studio pipeline](HIGH-FIDELITY-STUDIO-PIPELINE.md). For research and original project-adapted prompts use [Creator research and prompt lab](CREATOR-RESEARCH-AND-PROMPT-LAB.md). Scope guidance is not a ceiling on creative ambition or model capability: retrieve relevant additional sources and tools when needed, and build real verified milestones.
+
+Before claiming a playable milestone is polished or ready to show, use [GAME-SENSE-AND-PLAYABLE-QUALITY.md](GAME-SENSE-AND-PLAYABLE-QUALITY.md). Passing automated tests is not evidence that the player's experience meets the intended feel or visual quality. Label prototypes honestly and iterate on the actual game.

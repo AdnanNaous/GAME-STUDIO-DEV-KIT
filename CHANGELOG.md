@@ -1,5 +1,7 @@
 # v3.2 — Adaptive studio production, fidelity and player experience
 
+- Game sense and playable quality: real emotional design, meaningful agency/pacing, feedback, authored places, prototype vs release evidence and practical playtest. Includes recent creator interviews and an escape-game example; separates actual technical completion from player experience approval.
+
 - High-fidelity production pipeline with independent mesh, motion, visual style and frame-rate decisions; photoreal, bodycam, retro, high/low-poly, hybrid and isometric pathways; engine adapter references and event-synchronized audio/VFX.
 - Executable engine-neutral feedback timeline with 13 passing tests; immediate acceptance, confirmed contacts, dedupe, phase timing and lifecycle cleanup. No runtime game integration claimed.
 - Adaptive studio operating system and persistent skill application register; no artificial creativity ceiling, production-to-release phases, durable context, Git continuity and focused worker routes.
