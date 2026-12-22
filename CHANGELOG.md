@@ -1,4 +1,6 @@
-# Unreleased — Cinematic world and stylized production
+# Unreleased — Cinematic world, stylized production and player experience
+
+- Player-feeling production route: deliberate responsive motion, adventure pacing, meaningful exploration, living settlements, audio and atmosphere, original art direction and measurable player-centered playtest. Generic workflow, no private project or playtester material.
 
 - Six distinct visual reference studies, including geographic scene construction, stylized shading and animation, diegetic narrative, weather lighting, and cinematic transitions. Originals are not redistributed.
 - Original runnable Blender diorama example verified with 125 linked buildings, 320 regional trees, camera/assembly timeline, actual render and reload assertions. No claim of full animation or runtime hardware validation.

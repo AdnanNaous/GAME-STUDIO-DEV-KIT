@@ -58,3 +58,5 @@ For substantial development, use [BRICK-BY-BRICK.md](BRICK-BY-BRICK.md): derive 
 For 3D tasks: use [Blender mesh quality](BLENDER-MESH-QUALITY.md) to preserve requested high-poly detail and audit geometry before import. No arbitrary low-face budget.
 
 For cinematic, environment, stylized shader and weather work: [Cinematic world and stylized art](CINEMATIC-WORLD-AND-STYLIZED-ART.md), including six time-coded film studies and a runnable original Blender lab. Read the relevant route only.
+
+For player feedback, atmosphere, living world, game feel and pacing, route to [Player feeling into game systems](PLAYER-FEEL-AND-ADVENTURE-SYSTEMS.md). Convert subjective feelings into concrete, testable systems without sacrificing responsive controls.
