@@ -1,3 +1,9 @@
+# v3.1 — High-fidelity mesh production
+
+- Explicit higher poly count, dense surface detail and higher triangle density language when requested. Preserve detailed Blender masters and near-camera fidelity; use measured LODs when appropriate.
+- Read-only Blender mesh audit and actual Blender 4.3.2 fixture verification: evaluated counts, linked geometry, boundary flags, filtering, no overwrite and byte-identical source.
+- Retain all v3.0 production, examples and assets.
+
 # v3.0 — Brick-by-brick studio workflow
 
 - User-intent project brief, genre-adaptive complete playable units, connected roads/levels/loops, evidence and incremental release planning.
