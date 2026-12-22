@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "project": "",
+  "user_intent": "",
+  "genre": "",
+  "engine_version": "",
+  "canon": "",
+  "release_goal": "",
+  "baseline_ref": "",
+  "bricks": [
+    {"id":"B01","title":"","status":"planned","release":"V1","depends_on":[],"goal":"","entry":"","core_loop":"","content":"","exit":"","integration":"","continuity":"","acceptance":"","next_hook":"","evidence":{"playtest":"","regression":"","build":"","integration":"","review":""}}
+  ]
+}

@@ -1,3 +1,10 @@
+# v3.0 — Brick-by-brick studio workflow
+
+- User-intent project brief, genre-adaptive complete playable units, connected roads/levels/loops, evidence and incremental release planning.
+- 12 diverse simulated production designs and 18 passing structural ledger tests.
+- Durable project roadmap, dependency and active-brick checks, bounded next-task selection, handoff and future expansion templates.
+- Existing engine continuity, visual evidence gate, assets and prior playable example retained. See the v3.0 full archive for connected-brick example and its own QA evidence.
+
 # v2.9.2 — visual application and evidence gate
 
 - Staged camera comparisons, same-view atmospheric checks, character turntable/motion, art-directed UI and world quality.

@@ -51,3 +51,6 @@ Work on a narrow reversible slice. Run project tests and natural player input on
 Keep previous working build and saves. Record exact changes, evidence, blockers, next task and known limitations in the handoff. Ship only a verified, authorized coherent version. Reuse the core library on subsequent tasks: **see INDEX.md to browse everything, not to load everything into context.**
 
 For visual tasks, use [Visual quality gate](VISUAL-QUALITY-GATE.md). Prove changed scene, model, motion, UI and applied skill evidence, not merely installation. Extracted ZIP contains the validator and evidence template.
+
+
+For substantial development, use [BRICK-BY-BRICK.md](BRICK-BY-BRICK.md): derive one complete player experience from the user's actual game, finish and verify it before extending the world. Keep a project-local ledger and preserve the current engine, canon, saves and release evidence.
