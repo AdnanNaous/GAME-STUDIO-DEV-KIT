@@ -12,7 +12,7 @@
 - **Start a new game:** define player experience, genre, target platform, camera/art direction, core loop, engine and constraints. Choose the smallest playable slice with a real beginning, meaningful interaction and ending/return/checkpoint.
 - **Fix a defect:** reproduce it in the actual game. Identify affected files and expected behavior, repair, then rerun the same test.
 
-Use the `TASK-CARD.md` to record goal, engine/version, genre, milestone, files, acceptance and next step. If the user supplied a plain-language idea, translate it into this card yourself. Do not ask for jargon.
+Use the work packet in [SMALL-AGENT-PROTOCOL.md](SMALL-AGENT-PROTOCOL.md) or the extracted ZIP's `TASK-CARD.md` to record goal, engine/version, genre, milestone, files, acceptance and next step. If the user supplied a plain-language idea, translate it into this card yourself. Do not ask for jargon.
 
 ## 2. Precedence and context budget
 
@@ -32,7 +32,9 @@ Check the actual game project with `python engine_guard.py check --project PROJE
 
 ## 4. Find the minimum suitable material
 
-If the coordinator has the extracted ZIP beside the project, not over it, reuse that location. Otherwise start with the exact direct paths in the small-agent protocol and retain the engine lock. Look up one focused skill and a few matching assets using the offline managers only when available:
+If the coordinator has the extracted ZIP beside the project, not over it, reuse that location. Otherwise start with the exact direct paths in the small-agent protocol and retain the engine lock. **Fast main-only asset and skill lookup:** run [worker_lookup.py](worker_lookup.py) (about 138 KB, Python standard library only) for real v3.2 catalog paths and provenance. Examples: `python worker_lookup.py skill "godot ui control" --limit 1` and `python worker_lookup.py asset "waterfall" --kind 3d --limit 3`. Do not read its embedded data into context. The worker protocol explains why archive paths aren't GitHub-main paths.
+
+Look up one focused skill and a few matching assets using the full archive's offline managers only when available:
 
 ```sh
 python studio_route.py plan --engine godot-2d --genre platformer --phase prototype --task qa --limit 2
@@ -48,7 +50,7 @@ Use an actual returned skill name in place of NAME; adapt engine, genre and task
 
 Work on a narrow reversible slice. Run project tests and natural player input on the real game; for visual work compare same camera and actual motion; for performance record exact hardware/settings and measured timings. Unit tests, simulations, concept images, asset counts and package size have limited scope; do not call them a playable game or hardware validation.
 
-Keep previous working build and saves. Record exact changes, evidence, blockers, next task and known limitations in the handoff. Ship only a verified, authorized coherent version. Reuse the core library on subsequent tasks: **see INDEX.md to browse everything, not to load everything into context.**
+Keep previous working build and saves. Record exact changes, evidence, blockers, next task and known limitations in the handoff. Ship only a verified, authorized coherent version. Reuse the core library on subsequent tasks: **see the extracted ZIP's INDEX.md to browse everything, not to load everything into context.**
 
 For visual tasks, use [Visual quality gate](VISUAL-QUALITY-GATE.md). Prove changed scene, model, motion, UI and applied skill evidence, not merely installation. Extracted ZIP contains the validator and evidence template.
 
