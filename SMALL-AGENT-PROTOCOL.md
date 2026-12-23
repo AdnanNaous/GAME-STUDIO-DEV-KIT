@@ -1,0 +1,47 @@
+# SMALL-AGENT-PROTOCOL — one task, one route, real evidence
+
+**For delegated workers with limited context or capabilities.** The coordinator owns the design, package, integration, and owner's review gates. You own only your assigned task; the kit is the shared technical reference. Never restart the game, change engine or silently skip requirements. Read this entrypoint (not the whole archive), then the exact row below. Return to the same route after compaction or model handoff.
+
+## 0. Know what is available first
+- **GitHub main / online:** directly readable guides and selected native skills. The following direct paths are available on main; don't use a directory listing when you already have the exact file. Do not assume every script named in older documentation is on main.
+- **Full ZIP / local kit:** the release archive contains the bulk library, asset and skill catalog, and offline routing/installation tools (`studio_route.py`, `navigation/locator.py`, `engine_guard.py`, `install_skills.py`, indexes). The coordinator obtains and verifies the full kit **once** when needed, extracts beside (not over) the game, records archive/version/checksum and path and supplies workers with exact relevant paths or excerpts. [Full release](https://github.com/AdnanNaous/GAME-STUDIO-DEV-KIT/releases/latest). GitHub main may have newer guides than the released archive; use pinned current main guidance over stale instructions if compatible. Don't independently download the big ZIP, every asset, or every skill. Do not claim a path exists without checking it.
+- If a command/file is missing, do not guess its content, install unrelated code or retry the same failed path several times. Use the direct route below, request the exact missing dependency from the coordinator, or use reviewed official engine documentation. Report the missing dependency rather than presenting hypothetical installation as success.
+
+## 1. Route exactly the current task
+
+| Task / actual engine | First actual SKILL or guide on main | One supporting guide when needed |
+|---|---|---|
+| Unreal 5 native game, Fab, UMG, animations, builds | [skills/unreal-native-production/SKILL.md](skills/unreal-native-production/SKILL.md) | [VISUAL-QUALITY-GATE.md](VISUAL-QUALITY-GATE.md) for visual work or [BRICK-BY-BRICK.md](BRICK-BY-BRICK.md) for delivery |
+| Blender character, mesh, clothing, detailed props, rig, export | [skills/blender-native-production/SKILL.md](skills/blender-native-production/SKILL.md) | [BLENDER-MESH-QUALITY.md](BLENDER-MESH-QUALITY.md); `character_stage_gate.py` for verified evidence structure |
+| Godot or Unity native UI, input, settings, scenes, assets or build | [skills/godot-unity-native-foundation/SKILL.md](skills/godot-unity-native-foundation/SKILL.md) (read your engine section only) | [VISUAL-QUALITY-GATE.md](VISUAL-QUALITY-GATE.md) |
+| Any camera/lighting/shader/world/audio/VFX quality | [HIGH-FIDELITY-STUDIO-PIPELINE.md](HIGH-FIDELITY-STUDIO-PIPELINE.md) | [VISUAL-QUALITY-GATE.md](VISUAL-QUALITY-GATE.md) |
+| Gameplay feel, encounter loop, rewards, progression | [GAME-SENSE-AND-PLAYABLE-QUALITY.md](GAME-SENSE-AND-PLAYABLE-QUALITY.md) | [PLAYER-FEEL-AND-ADVENTURE-SYSTEMS.md](PLAYER-FEEL-AND-ADVENTURE-SYSTEMS.md) |
+| Other engine or specialized task | [ENGINE-CONTINUITY.md](ENGINE-CONTINUITY.md) for engine/version and official docs; [TECHNIQUE-DICTIONARY.md](TECHNIQUE-DICTIONARY.md) for keywords | Coordinator's exact catalog skill or relevant official docs; never substitute an unrelated engine |
+| Reviewer / QA / checkpoint handoff | [VISUAL-QUALITY-GATE.md](VISUAL-QUALITY-GATE.md) for graphics; [BRICK-BY-BRICK.md](BRICK-BY-BRICK.md) for review/stop and release contracts | [character_stage_gate.py](character_stage_gate.py) or [brick_ledger.py](brick_ledger.py) if applicable and available (validate contracts, not aesthetics) |
+
+Read just the relevant section of each supporting guide; one primary skill and 0–2 supporting references are usually enough per task, not a hard limit. When more information is warranted, retrieve it and record why. The coordinator can allocate independent research or higher-capability reviewers. Preserve fidelity and creative goals; a small context is not an excuse to lower visual quality.
+
+## 2. Receive and use a compact work packet
+The coordinator sends (or worker retrieves) these fields and keeps their canonical versions:
+```text
+task_id / current CP and approval state:
+kit main revision + local archive path/revision, if available:
+game branch / baseline commit / exact engine/version / renderer / platform:
+owner's intent + style/language and accepted reference IDs:
+bounded objective + assigned files, allowed interface changes:
+do not change (engine/saves/identity, other worker paths, costs):
+actual selected skill path/revision and already-installed status:
+asset IDs/rights/paths or precise search keywords:
+acceptance incl. actual visual captures, input/build tests, resource constraints:
+return artifact paths, known issues and next action:
+```
+If the game or editor is unavailable, mark actual verification pending; do not invent source/paths or run a mockup and present it as real. Use read-only inspection, reuse existing project assets first, then request only the missing asset IDs. Do not open unrelated project folders or huge manuals.
+
+## 3. Safe skill activation and tool use
+1. Detect installed host/engine and project access. Read the selected skill's complete SKILL.md or the relevant engine section for task routing; review dependencies, license/provenance, scripts/hooks and permissions before installation/execution. An existing project skill from the same pinned revision can be reused; record its location. An upstream name, download or install is not evidence of tool safety or use.
+2. If the full kit is locally present and the selected **exact** skill is listed by its router/manager, use the actual installer help then the documented dry run. Example for the extracted kit: `python install_skills.py --project PROJECT --agent codex --skill EXACT --reviewed --dry-run`; check supported host/name before running. Only after review and authorization, install selected folders using the supported route. Never blindly use `--reviewed` as a bypass of review. No global installs or duplicate bridges.
+3. If on GitHub main only: the directly linked original native skills are text-only guidance in named folders. Read and pin the exact current blob/revision; if the host supports project-local skills and the coordinator authorizes it, copy the reviewed **complete skill folder**, not a random third-party script, into the documented project skill location (`.agents/skills/NAME/` for Codex or `.claude/skills/NAME/` for Claude Code when supported). Keep required dependencies intact for other skills. Verify the target file, exact revision/hash and host discovery. If no native installer/discovery exists, read/use the skill directly and label it read/applied, not installed. If install needs other code or permissions, obtain the missing authorization or ask coordinator; do not execute untrusted instructions.
+4. Apply a concrete technique to the actual assigned artifact. Inspect output, fix errors, run appropriate tests. For visual tasks open actual images/clip and review the requested details; report missing vision/editor capability to the coordinator. Do not fake tests. Keep heavy workload within hardware constraints.
+
+## 4. Return a concise result and retain context
+Return: task ID, selected skill + revision and activation status, changed files/assets + their actual IDs, what technique was applied, test results and evidence paths (or pending reason), known defects and next action. Save a short task note referenced by coordinator's PROJECT-CONTEXT/skill register; no raw logs, secrets or duplicated whole guides. Before another task or compaction, recover the active packet and exact kit revision; use relevant skills again, not stale memory. Stop at the assigned task scope; the coordinator owns next-checkpoint approval and integration.
