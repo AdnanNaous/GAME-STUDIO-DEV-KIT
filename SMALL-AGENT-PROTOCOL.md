@@ -7,6 +7,28 @@
 - **Full ZIP / local kit:** the release archive contains the bulk library, asset and skill catalog, and offline routing/installation tools (`studio_route.py`, `navigation/locator.py`, `engine_guard.py`, `install_skills.py`, indexes). The coordinator obtains and verifies the full kit **once** when needed, extracts beside (not over) the game, records archive/version/checksum and path and supplies workers with exact relevant paths or excerpts. [Full release](https://github.com/AdnanNaous/GAME-STUDIO-DEV-KIT/releases/latest). GitHub main may have newer guides than the released archive; use pinned current main guidance over stale instructions if compatible. Don't independently download the big ZIP, every asset, or every skill. Do not claim a path exists without checking it.
 - If a command/file is missing, do not guess its content, install unrelated code or retry the same failed path several times. Use the direct route below, request the exact missing dependency from the coordinator, or use reviewed official engine documentation. Report the missing dependency rather than presenting hypothetical installation as success.
 
+## 0A. Search the real archive catalog without downloading the archive
+
+[worker_lookup.py](worker_lookup.py) is a small self-contained Python 3.8+ catalog tool (about 138 KB; no third-party libraries, network calls, asset extraction or installation). It contains an immutable compressed metadata snapshot generated from the verified public v3.2 ZIP: 13,531 asset/reference/dependency records and 422 exact skill names across 25 source repositories. All catalog paths were checked against that archive. The current main-only native skills are listed in the route table below. **Do not paste the compressed catalog into the model's context. Run the tool and read only its bounded JSON results.**
+
+```sh
+python worker_lookup.py asset "arch" --kind 3d --format glb --limit 3
+python worker_lookup.py asset "waterfall" --kind 3d --limit 3
+python worker_lookup.py asset "footstep" --kind audio --limit 3
+python worker_lookup.py asset "alegreya" --kind font --limit 2
+python worker_lookup.py skill "godot ui control" --limit 1
+python worker_lookup.py skill "unreal packaging" --limit 1
+python worker_lookup.py skill "blender clothing" --limit 1
+python worker_lookup.py --self-test
+```
+
+These searches use names/pack metadata, not image similarity or quality certification. Use an exact name, short singular search word, format or kind rather than a long creative prompt. Result contains archive-relative path, source and recorded license; skills also include revision, SHA-256 and tier. The coordinator retrieves only the selected, verified folders and dependent files from the extracted archive or authorized original source. Example: an arch query found `library/full-assets/additional-cc0/kenney-medieval-collection/assets/kenney/castle-kit/Models/GLB format/tower-square-arch.glb` (catalog CC0 source Kenney). That is a stylized candidate, **not** evidence of a photorealistic ruined arch. For photorealism, inspect actual candidate preview and target renderer, and search compatible owned Fab/source assets if the kit doesn't meet the art target. For a worker without terminal access, ask coordinator for the literal search results (3–5 candidates), not the entire catalog.
+
+Before import, assess role, target style, resolution/geometry and current renderer; verify author/license/entitlement and compatible format; check texture/material/rig/collider/animation dependencies, hash and attribution. Import one selected candidate into a scratch scene and inspect it at the actual game camera/motion. Preserve reusable editable masters and record accepted asset IDs in project context. Reject visual/style mismatch; never use "free" as a proxy for commercial rights or quality. Reference-only files are not production assets; review-only skills are excluded by default; do not install a framework merely because it exists. The small index does not certify individual safety, rights or compatibility.
+
+### Fast release handoff for a delegated build worker
+Use the exact engine-native production skill for the installed version and [BRICK-BY-BRICK.md §2A/2C](BRICK-BY-BRICK.md). Coordinator supplies the actual project/commit, target, build command/preset, artifact destination and permission. Build/cook/package the actual project, launch the actual target executable, test the scoped preview and prior working behavior, save logs/screens/video, compute file size and SHA-256, verify authorized pinned download URL and remote bytes, retain previous build/saves and rollback path. Do not publish automatically, invent a Windows build from a smoke test, or confuse a GitHub-generated source ZIP with a playable artifact. The coordinator delivers a short summary in the **owner's preferred language specified in the work packet**, including known limits, reviewed visual evidence and a direct verified download if available; stop for the next-checkpoint decision when required.
+
 ## 1. Route exactly the current task
 
 | Task / actual engine | First actual SKILL or guide on main | One supporting guide when needed |
@@ -27,7 +49,7 @@ The coordinator sends (or worker retrieves) these fields and keeps their canonic
 task_id / current CP and approval state:
 kit main revision + local archive path/revision, if available:
 game branch / baseline commit / exact engine/version / renderer / platform:
-owner's intent + style/language and accepted reference IDs:
+owner's intent + preferred report language, separate game language, style and reference IDs:
 bounded objective + assigned files, allowed interface changes:
 do not change (engine/saves/identity, other worker paths, costs):
 actual selected skill path/revision and already-installed status:
