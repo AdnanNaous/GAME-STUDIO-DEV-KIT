@@ -1,8 +1,8 @@
-# Start here
-
-Download and extract the full ZIP next to your game. Paths below refer to the extracted archive, not this GitHub landing page.
-
 # GAME STUDIO DEV KIT — Start here
+
+**Delegated worker or limited-context model? Open [SMALL-AGENT-PROTOCOL.md](SMALL-AGENT-PROTOCOL.md) first.** It gives direct native skill links, a small task packet, safe activation and fallback routes. Read the task-specific row, not the whole archive. The coordinator downloads and indexes the full release once when needed; workers reuse exact paths.
+
+**Where files live:** GitHub main contains directly readable selected guides and native skills; the [full release ZIP](https://github.com/AdnanNaous/GAME-STUDIO-DEV-KIT/releases/latest) contains the bulk catalogs, the offline router, locator, engine guard and installer. Verify a command exists locally before running it. If you only have main, use the direct worker routes or request the precise missing folder from the coordinator. Do not blindly download the ZIP per task.
 
 **Read this page first. You do not need to read the whole ZIP.** This is one complete studio library, not one enormous prompt. Use only the instructions, assets and tools needed for today's playable milestone. You can build a new game or continue an existing one, with any genre, engine or visual style.
 
@@ -28,11 +28,11 @@ Do not let a library reference override the game, user permission or safety. Res
 A larger capable model may coordinate several independent tasks, but each worker still uses a bounded task card and relevant sources. Escalate a genuinely difficult architectural, art or cross-system decision instead of widening every task. See `SMALL-AGENT-PROTOCOL.md`.
 
 ## 3. Engine continuity first — required
-Check the actual game project with `python engine_guard.py check --project PROJECT`. [ENGINE-CONTINUITY.md](ENGINE-CONTINUITY.md) explains 29 supported discovery/onboarding paths, engine identity lock, official installation and migration. If continuing, record the detected engine/version in the project with `python engine_guard.py lock --project PROJECT`; it will never overwrite a previous lock. For a new game select based on requirements and record it once. Use `python engine_guard.py onboard --project PROJECT` for selected official install and skill candidates. A browser demo is not the default engine.
+Check the actual game project with `python engine_guard.py check --project PROJECT` **from the extracted full kit, if present**. If only GitHub main is present, inspect the engine marker, local version and existing lock directly and use the worker route; ask the coordinator for the guard only when needed. [ENGINE-CONTINUITY.md](ENGINE-CONTINUITY.md) explains 29 supported discovery/onboarding paths, engine identity lock, official installation and migration. If continuing, record the detected engine/version in the project with `python engine_guard.py lock --project PROJECT`; it will never overwrite a previous lock. For a new game select based on requirements and record it once. Use `python engine_guard.py onboard --project PROJECT` for selected official install and skill candidates. A browser demo is not the default engine.
 
 ## 4. Find the minimum suitable material
 
-Extract the ZIP beside the project, not over it. Look up one focused skill and a few matching assets using the offline managers:
+If the coordinator has the extracted ZIP beside the project, not over it, reuse that location. Otherwise start with the exact direct paths in the small-agent protocol and retain the engine lock. Look up one focused skill and a few matching assets using the offline managers only when available:
 
 ```sh
 python studio_route.py plan --engine godot-2d --genre platformer --phase prototype --task qa --limit 2
