@@ -53,7 +53,7 @@ Keep previous working build and saves. Record exact changes, evidence, blockers,
 For visual tasks, use [Visual quality gate](VISUAL-QUALITY-GATE.md). Prove changed scene, model, motion, UI and applied skill evidence, not merely installation. Extracted ZIP contains the validator and evidence template.
 
 
-For substantial development, use [BRICK-BY-BRICK.md](BRICK-BY-BRICK.md): derive one complete player experience from the user's actual game, finish and verify it before extending the world. Keep a project-local ledger and preserve the current engine, canon, saves and release evidence.
+For substantial development, use [BRICK-BY-BRICK.md](BRICK-BY-BRICK.md): derive one complete player experience from the user's actual game, finish and verify it before extending the world. Keep a project-local ledger and preserve the current engine, canon, saves and release evidence. When the owner wants milestone-by-milestone approval, use the user-reviewed CP workflow: finish the current checkpoint, capture and inspect actual results, provide a concise owner-language review packet with a verified download if available, save context/roadmap/checklist in the game repository, and stop until the owner approves the next CP. Do not begin later checkpoints from a broad roadmap or accidental future-phase prompt. Keep README.md concise; link README-PROFESSIONAL.md and versioned developer context.
 
 For 3D tasks: use [Blender mesh quality](BLENDER-MESH-QUALITY.md) to preserve requested high-poly detail and audit geometry before import. No arbitrary low-face budget.
 
