@@ -43,6 +43,18 @@ Use the exact engine-native production skill for the installed version and [BRIC
 
 Read just the relevant section of each supporting guide; one primary skill and 0–2 supporting references are usually enough per task, not a hard limit. When more information is warranted, retrieve it and record why. The coordinator can allocate independent research or higher-capability reviewers. Preserve fidelity and creative goals; a small context is not an excuse to lower visual quality.
 
+### Readable online paths versus archive paths — do not confuse them
+
+**Open the MAIN primary guide first; archive candidates returned by the catalog are optional additional material.** The archive paths start with `library/` and are *not* GitHub-main file URLs. For an archive skill or asset, ask the coordinator for its actual extracted folder or a selected relevant excerpt; do not try opening that archive path on GitHub or repeatedly click the skills directory. GitHub readers may not list directories or follow relative links, so these are the exact direct URLs:
+
+- Unreal: https://github.com/AdnanNaous/GAME-STUDIO-DEV-KIT/blob/main/skills/unreal-native-production/SKILL.md
+- Blender: https://github.com/AdnanNaous/GAME-STUDIO-DEV-KIT/blob/main/skills/blender-native-production/SKILL.md
+- Godot and Unity: https://github.com/AdnanNaous/GAME-STUDIO-DEV-KIT/blob/main/skills/godot-unity-native-foundation/SKILL.md
+
+The direct native skills have a small actionable workflow without the archive. The catalog's skill version/engine compatibility must be checked in the actual SKILL.md, and its tier/license/provenance is not a certification of review, compatibility or safety.
+
+**Observed installer behavior (v3.2, isolated fixture):** selecting one archive upstream skill with the existing installer adds that one plus six first-party local studio skills, not all 422. A verified dry run of `godot-ui-control` on an isolated recognized Godot fixture reported 7 planned copies and 16,140 verified package files. The actual authorized disposable fixture install copied seven, the selected skill and its companion reference were byte-identical, the source and Apache-2.0 notice were present, and a repeat dry run reported 7 already present. No upstream scripts were executed or Godot runtime tested. Batch selected reviewed skills into a single coordinator installer call (repeat `--skill EXACT` where documented), so workers don't repeatedly scan the 0.5 GB archive or race writes. Keep integrity checks intact. If the worker only needs the direct main skill, it can read it immediately; copying the complete reviewed single-folder skill is sufficient when the host supports it and the coordinator authorizes it. Never open a giant list of skills in the worker model just to check an install.
+
 ## 2. Receive and use a compact work packet
 The coordinator sends (or worker retrieves) these fields and keeps their canonical versions:
 ```text
