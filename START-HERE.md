@@ -1,5 +1,7 @@
 # GAME STUDIO DEV KIT — Start here
 
+**Settlement, atmosphere and menu:** [layout and navigation](SETTLEMENT-LAYOUT-AND-NAVIGATION.md) covers street/parcel/door constraints, native path proof and a compact planar audit; [layered atmosphere & checkpoint menu](ATMOSPHERE-AND-CHECKPOINT-MENU.md) covers realistic fog/smoke/vegetation/occupancy and actual save-to-menu transitions. Select only if relevant.
+
 **For assets and immersive feedback:** [Autonomous asset acquisition](ASSET-ACQUISITION.md) routes authorized free Fab/Unity/Godot library searches, compatibility/rights/preflight and imports. [Immersive feedback and spatial audio](IMMERSIVE-FEEDBACK-AND-SPATIAL-AUDIO.md) covers world-driven reactive HUD/lens effects, synchronized event feedback, headphone/stereo and supported 5.1/7.1, measured actual device testing. Use only the applicable route; no generic effects stack.
 
 **Production defaults:** [PRODUCTION-DEFAULTS.md](PRODUCTION-DEFAULTS.md) — zero additional spend unless owner explicitly requests paid items; English default, preserve project identity and owner's language for reports; high detail is not an arbitrary polygon/download-size ceiling. Pinned current kit, bounded tasks, real visual tests. For creator techniques and contemporary East Asian sources use `python reference_lookup.py creator "modular materials" --limit 3`, [Next Level Game Art](NEXT-LEVEL-GAME-ART.md), [East Asian technology](EAST-ASIAN-TECH-REFERENCES.md). The creator history is metadata/description-based original notes, not a transcript archive; don't load all entries.

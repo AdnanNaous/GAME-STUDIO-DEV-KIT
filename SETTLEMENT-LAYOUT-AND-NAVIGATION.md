@@ -1,0 +1,32 @@
+# Settlement layout, architectural plausibility and navigation
+
+**Route:** village, city, hub, fortress, interior, road, levels with buildings or NPC schedules. Use when the game has walkable places; adapt to the actual genre/engine/scale. A beautiful menu angle is not proof that the place works.
+
+## Design the place before decorating it
+1. Establish purpose, terrain, scale, climate, economy, landmark, settlement boundary and arrival/exit. Read the approved project identity, gameplay camera, motor/capsule dimensions and NPC needs. Map contours, water, grades, foundations, stairs and bridges according to the fictional setting.
+2. Draw the circulation skeleton: hub, roads, side paths, gates, bridges, plazas, round trips and intentionally marked dead ends. Allocate parcels and building footprints based on that skeleton. Make entrances face a plausible accessible path, not blank walls or the back of another house. Give houses believable yards, setbacks or intentional shared walls; account for eaves, balconies, stairs, fences and swinging doors. Reserve space for fire, trees, stalls, carts, furniture and crowds rather than placing them in the walkable corridor.
+3. Define building role (residence, market, workshop, inn, storage, etc.), accessible doors, interiors and vertical connections. Mark public, private/locked and visual-only explicitly. Do not silently promise every facade is enterable; do not use a decorative door to mislead players. A private door can have a connected approach but still require a key. A background-only building can use fewer resources, but must read as a plausible building from all visible angles.
+4. Author placement with manual blockers or a seeded constraint solver, not random scatter or camera-only stacking. Candidate transforms must satisfy footprint separation, clearance, orientation toward an approach, path connectivity and available support/height. Reject and locally repair failed candidates; save seed, version and approved authored landmarks. Keep intentional shared walls explicit; never permit positive interior building overlap. Curated placement is equally valid. Adjust the roads/plots where useful before choosing assets, not after a camera hides the mistake.
+5. Establish inhabitants and use: assign homes, schedules, destinations, doors, work/rest/social locations and occupancy-driven window/chimney activity. Use actual path requests and door state, handle failure and replan; avoid teleportation masquerading as walking. Test safe crowd movement, changing paths, NPC return trips, and empty/unoccupied buildings.
+
+## Compact plan audit (no engine dependency)
+Export scaled **metres** from the actual blockout. Each plane is a horizontal projection of a floor/level, not proof of vertical clearance. Use conservative convex collision proxies; concave structures use multiple convex parts. Record building and obstacle parts, path nodes, edges with corridor widths, thresholds/approaches, access and required journeys. Width includes the character's clearance envelope; set minima from the real player/NPC capsule, movement and interaction needs, not from a universal metric. Shared walls need mutual explicit exemption; true overlaps still fail. Split cross-plane paths and test stairs/lifts/bridges natively.
+
+```sh
+python settlement_layout_audit.py examples/settlement-layout.example.json
+python settlement_layout_demo.py --seed 42 --count 12
+python -m unittest test_settlement_layout_audit -v
+```
+
+The demo emits one reproducible **original sample street**, not a city template or engine scene. The audit flags overlaps, undersized gaps/corridors, blocked routes, invalid entrances and disconnected declared journeys. Its passing result is strictly `layout-structure-valid`, not a native navigation/build/playtest pass. It cannot discover geometry missing from its input, test slopes, terrain heights, door swing/opening geometry, interiors, roof overhangs, vertical room clearance, line of sight, crowded movement or actual navigation physics. Use actual engine exports and cross-check against the scene. Do not manually falsify footprints or omit objects just to pass. Keep plan and findings in project QA; fix the scene, re-export and rerun.
+
+## Native acceptance gate
+- Top-down orthographic/blockout plan with roads, lots, thresholds, scale, obstacles, roof outline and accessible interiors. Inspect overhead, side and rear angles, then normal gameplay camera; compare the approved baseline. Walk/path from hub to each required entrance/interior and return; verify the completed path reaches the intended endpoint, not merely a partial path or a successful query. Cross levels by actual traversable stairs/bridges; inspect capsule, slopes, headroom and collisions in native debug views.
+- Play tests: spawn/return, opening/locking doors, fire/market/quest paths, interaction and camera clearances, NPC home/work/rest route, rerouting when a gate closes, no stuck loops or geometry clipping. Use a collision/nav overlay in internal evidence; final owner gallery shows the game itself, not debug art. Report inaccessible facades and incomplete interiors honestly.
+- Confirm atmosphere, vegetation and lighting do not conceal navigational problems. Test in the maximum requested fog and actual camera. Keep [atmosphere/checkpoint menu](ATMOSPHERE-AND-CHECKPOINT-MENU.md) and [visual gate](VISUAL-QUALITY-GATE.md) close. No mandatory engine switch, art-style template or polygon downgrade.
+
+## Source routes (match exact installed engine)
+- [Level Design Book: Layout](https://book.leveldesignbook.com/process/layout)
+- Unreal: [Navigation System](https://dev.epicgames.com/documentation/en-us/unreal-engine/navigation-system-in-unreal-engine), [basic navigation](https://dev.epicgames.com/documentation/unreal-engine/basic-navigation-in-unreal-engine?application_version=5.9), [navmesh modification](https://dev.epicgames.com/documentation/en-us/unreal-engine/overview-of-how-to-modify-the-navigation-mesh-in-unreal-engine).
+- Unity: [AI Navigation](https://docs.unity3d.com/Packages/com.unity.ai.navigation@2.0/manual/index.html), [NavMesh.CalculatePath](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/AI.NavMesh.CalculatePath.html). Inspect path status, not Boolean alone.
+- Godot: [navigation meshes](https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmeshes.html), [NavigationServer](https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationservers.html).

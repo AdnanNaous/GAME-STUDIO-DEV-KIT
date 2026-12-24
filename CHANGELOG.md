@@ -1,3 +1,8 @@
+# Main update — believable settlements and checkpoint-linked atmosphere (2026-12-24)
+
+- Plan streets, parcels, entrances, access, NPC occupancy and circulation before decoration. Read-only convex-footprint/corridor/graph audit, example and seeded illustrative generator; 17 synthetic tests passed including 20 generated 12-building plans. Actual collision/navmesh, visual, vertical and runtime testing still required.
+- Layered fog and source-driven smoke, coherent flora/window occupancy, real playable hub and optional cached save-aware menu with verified Continue handoff. Routes added for build captain and small workers; no native engine execution claimed.
+
 # Main update — reactive in-game presentation, spatial audio and asset acquisition (2026-12-24)
 
 - Autonomous free-first, authorized Fab/Unity/Godot asset candidate search and selected import: preview, rights/compatibility, resource preflight, reusable caches and verified native integration. No bulk downloads or paid commitments.

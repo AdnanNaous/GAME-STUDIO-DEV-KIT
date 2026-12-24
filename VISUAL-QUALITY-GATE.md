@@ -1,5 +1,7 @@
 # Visual quality gate — proof before claims
 
+For settlements, menu backgrounds or walkable hubs, require [logical layout/native navigation](SETTLEMENT-LAYOUT-AND-NAVIGATION.md) and [atmosphere/save-aware menu](ATMOSPHERE-AND-CHECKPOINT-MENU.md): overhead and rear views, footprint and route audit, actual player/NPC nav and door tests, fog/readability and true save transition clips. A single front-facing menu shot cannot establish spatial validity.
+
 This is a required gate for visual changes, not a new engine or artistic template. If no visual task is active, do not load these details. A copied skill, asset count, generated concept image, edited value, successful build or test is not proof of a visual improvement.
 
 ## 1. Establish actual baseline

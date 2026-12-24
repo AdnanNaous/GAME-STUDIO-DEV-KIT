@@ -1,5 +1,7 @@
 # Motion and presentation — game-native, consistent, measured
 
+For live or cached last-checkpoint menu backgrounds, actual hub scenes, layered fog/smoke and accurate Continue handoff, read [atmosphere and checkpoint menus](ATMOSPHERE-AND-CHECKPOINT-MENU.md). Use save-linked previews and actual verified game state, not camera-only scenery or fake loading.
+
 When the presentation responds to rain, gusts, contacts, impacts, player state or nearby sound, use [IMMERSIVE-FEEDBACK-AND-SPATIAL-AUDIO.md](IMMERSIVE-FEEDBACK-AND-SPATIAL-AUDIO.md). Test state transitions in actual play, synchronized source direction, device-aware audio and reduced-motion/input stability rather than decorative UI shake.
 
 Research a matching real screen or motion context using [reference-to-original](REFERENCE-TO-ORIGINAL.md) and the [UI/learning sources](REFERENCE-LEARNING-SOURCES.md)—e.g. `python reference_lookup.py surface loading` or `surface menu`. Observe the actual source, learn the principle, and create a distinct original scene from project assets. Do not copy other games' image, title, interface, exact cinematic motion or music. Manage imports, shader work, clip length and caches via [resource management](RESOURCE-MANAGEMENT.md). Final gallery is the actual project, not the reference board.

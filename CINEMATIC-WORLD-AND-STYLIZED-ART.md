@@ -1,6 +1,8 @@
 # Cinematic world-building and stylized graphics
 **Route:** cinematic intro/outro, world geography, stylized 3D, environment art, camera direction, graphics/shading, visual polish. Use only the relevant sections with the active game brief, engine lock, BRICK-BY-BRICK and VISUAL-QUALITY-GATE. Do not change the game engine.
 
+For inhabitable environments use [settlement layout](SETTLEMENT-LAYOUT-AND-NAVIGATION.md) before set dressing and [layered atmosphere](ATMOSPHERE-AND-CHECKPOINT-MENU.md) for global/local depth, smoke, window activity and real-world menu staging. Verify full layout, actual walkability and native captures; never hide problems with camera or fog.
+
 ## Two reference studies: observations, not reverse-engineered source
 We reviewed both supplied films (720p): decoded all 1,440 frames of a 60-second 24 fps Kyoto miniature and all 1,292 frames of a 43.067-second 30 fps stylized game clip. Frame differences were measured across the entire clips, and 103 one-second stills were visually reviewed in temporal order. The footage proves what is visible in the render, not its code, topology, renderer, real-time performance, or production cost. The creator of the Kyoto clip describes Blender-based Angelo rendering, GSI elevation/map tiles, about 470,000 building footprints, original orchestral and synthesized instrumentation, and a roughly three-and-a-half-hour production time; these are reported claims, not independently verified. Audio tracks were present; peak and mean level were measured, but individual instruments and music authorship were not independently verified. No videos, frames, game assets, soundtrack or source data from these references are redistributed.
 

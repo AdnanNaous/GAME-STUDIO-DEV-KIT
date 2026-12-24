@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "units": "metres",
+  "constraints": {
+    "min_walk_width_m": 1.2,
+    "min_building_gap_m": 0.8
+  },
+  "buildings": [
+    {
+      "id": "house-a",
+      "parts": [
+        [
+          [
+            -6,
+            4
+          ],
+          [
+            -2,
+            4
+          ],
+          [
+            -2,
+            8
+          ],
+          [
+            -6,
+            8
+          ]
+        ]
+      ],
+      "access": "public",
+      "doors": [
+        {
+          "id": "front",
+          "threshold": [
+            -4,
+            4
+          ],
+          "approach_node": "porch-a",
+          "width_m": 1.2
+        }
+      ]
+    },
+    {
+      "id": "house-b",
+      "parts": [
+        [
+          [
+            4,
+            3
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            4,
+            7
+          ]
+        ]
+      ],
+      "access": "private",
+      "doors": [
+        {
+          "id": "front",
+          "threshold": [
+            6,
+            3
+          ],
+          "approach_node": "porch-b",
+          "width_m": 1.2
+        }
+      ]
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "bonfire",
+      "parts": [
+        [
+          [
+            -1,
+            1.3
+          ],
+          [
+            1,
+            1.3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            -1,
+            3
+          ]
+        ]
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "hub",
+      "xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "west",
+      "xy": [
+        -4,
+        0
+      ]
+    },
+    {
+      "id": "east",
+      "xy": [
+        6,
+        0
+      ]
+    },
+    {
+      "id": "porch-a",
+      "xy": [
+        -4,
+        2.5
+      ]
+    },
+    {
+      "id": "porch-b",
+      "xy": [
+        6,
+        1.5
+      ]
+    }
+  ],
+  "hubs": [
+    "hub"
+  ],
+  "edges": [
+    {
+      "a": "hub",
+      "b": "west",
+      "width_m": 2
+    },
+    {
+      "a": "hub",
+      "b": "east",
+      "width_m": 2
+    },
+    {
+      "a": "west",
+      "b": "porch-a",
+      "width_m": 1.2
+    },
+    {
+      "a": "east",
+      "b": "porch-b",
+      "width_m": 1.2
+    }
+  ],
+  "journeys": [
+    {
+      "from": "porch-a",
+      "to": "porch-b"
+    }
+  ]
+}
