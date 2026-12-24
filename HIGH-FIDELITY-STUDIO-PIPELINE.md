@@ -1,4 +1,6 @@
 # High-fidelity production pipeline: from feeling to shipped scene
+
+[Production defaults](PRODUCTION-DEFAULTS.md) and [Resource management](RESOURCE-MANAGEMENT.md) are shared constraints: preserve high-detail editable masters and use measured LODs, instancing, texture streaming/compression, relevant cooked content and platform compression. Shipping GB does not equal game quality or GPU frame time. Use free native workflows unless owner authorizes additional cost. See [Next Level Game Art](NEXT-LEVEL-GAME-ART.md) for task-routed modular/material/fidelity study and [East Asian tech references](EAST-ASIAN-TECH-REFERENCES.md) for current studio methods.
 Use this route when the user expects genuine technical production, not a reskinned prototype.
 It is a studio engineering workflow, **not a replacement game engine**. Preserve the project's engine and requested identity. The assistant may invent original solutions, research tools, use local/remote compute and choose greater detail where useful and authorized. Do not arbitrarily cap ambition, face count, texture resolution, file size or animation count. Do not run unknown code, purchase compute, or redistribute third-party assets merely because they are accessible. Validate rights and dependencies; document what the real build supports.
 

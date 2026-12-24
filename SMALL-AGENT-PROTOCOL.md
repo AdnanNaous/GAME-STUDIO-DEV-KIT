@@ -1,5 +1,7 @@
 # SMALL-AGENT-PROTOCOL — one task, one route, real evidence
 
+Every worker uses [Production defaults](PRODUCTION-DEFAULTS.md). If selectively mounted files omit `START-HERE.md`, use the coordinator's active CP packet and matching compact guide or request only that missing exact file; do not read the full ZIP or invent access. Reference packet line: **references teach principles only; never import proprietary images/assets/transcripts into the game or final gallery.** Record actual source form (title-only, description/abstract, inspected slides/text/still, watched clip/timecode) and do not call metadata a watched video. Source route: `reference_lookup.py creator "task" --limit 3`, [professional Asian tech](EAST-ASIAN-TECH-REFERENCES.md).
+
 Use the strongest suitable available coordinator as BC/build captain (when the host offers model choice) for creative direction, difficult comparisons, integration, resource budgets and owner review. Smaller workers receive exact scoped assignments, not the responsibility to choose the entire game. For visual tasks retrieve only the exact relevant [reference lookup](reference_lookup.py) results (2–3 titles and useful frames), use [reference-to-original](REFERENCE-TO-ORIGINAL.md) and return observed critique + original implementation + retest. Read [resource management](RESOURCE-MANAGEMENT.md) before heavy operations; coordinate a single heavy job on constrained hardware, share caches and downloads rather than duplicate them. Do not send owner-facing pictures or messages from worker tasks.
 
 **First, recover the assigned CP, its permission boundary and pinned main revision.** [Checkpoint delivery](CHECKPOINT-DELIVERY.md) is the short shared contract. Do not act outside your task or advance a CP even if a later roadmap is loaded. Use the read-only `checkpoint_gate.py` if the coordinator provides state; never record owner approval yourself. Reuse the same selected skill/revision after context compaction; ask for only a missing path. Capture and view WIP internally, return evidence paths to the coordinator without sending unreviewed images to the owner.
@@ -65,7 +67,7 @@ The coordinator sends (or worker retrieves) these fields and keeps their canonic
 task_id / current CP and approval state:
 kit main revision + local archive path/revision, if available:
 game branch / baseline commit / exact engine/version / renderer / platform:
-owner's intent + preferred report language, separate game language, style and reference IDs:
+owner's intent + preferred report language (English fallback), separate game language, style and reference IDs; default budget zero; reference-only, never proprietary assets:
 bounded objective + assigned files, allowed interface changes:
 do not change (engine/saves/identity, other worker paths, costs):
 actual selected skill path/revision and already-installed status:

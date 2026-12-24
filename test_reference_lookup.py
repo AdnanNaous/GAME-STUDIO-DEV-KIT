@@ -1,5 +1,5 @@
 import unittest
-from reference_lookup import normal, select, show_shots, stats, match, read, limit
+from reference_lookup import normal, select, show_shots, stats, match, read, limit, creator_search
 
 FIXTURE=[
     {"id":"steam:1","title":"Valheim","category":"survival","tags":["world","lighting","building"],
@@ -25,6 +25,15 @@ class TestLookup(unittest.TestCase):
     def test_limit(self):
         for val in ("0","13"):
             with self.assertRaises(Exception):limit(val)
+    def test_creator_query(self):
+        result=creator_search("trim sheets",2)
+        self.assertLessEqual(len(result["sources"]),2)
+        self.assertTrue(any("trim" in i["title"].lower() for i in result["sources"]))
+        self.assertTrue(all(i["url"].startswith("https://www.youtube.com/") for i in result["sources"]))
+    def test_creator_no_invented_transcript(self):
+        result=creator_search("Crimson Desert",3)
+        self.assertTrue(result["sources"])
+        self.assertTrue(all("transcript" in i["source_form"] or "metadata only" in i["source_form"] for i in result["sources"]))
     def test_actual_catalog(self):
         data=read();info=stats(data)
         self.assertGreater(info["games"],100)

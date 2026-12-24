@@ -4,6 +4,8 @@ The project is the product, the references are teachers. Do not ship, trace, col
 
 ## Fast route (coordinator and small workers)
 
+For creator-specific learning, `python reference_lookup.py creator "modular materials" --limit 3` searches [Next Level Game Art's indexed public history](NEXT-LEVEL-GAME-ART.md), with source-form labels and original experiments for reviewed descriptions. [East Asian technology](EAST-ASIAN-TECH-REFERENCES.md) adds current Japanese, Chinese and Korean studio sessions, papers and optional book pointers. Choose the free actual public source first. Never treat title/abstract/description as a watched transcript; references teach principles, not assets.
+
 1. Read the project direction, current task and checkpoint; choose one player-facing problem. Match reference camera, art style, platform, screen role and player action. Don't compare a stylized low-poly scene against a photoreal close-up or a photo-mode promo against a gameplay HUD. Use a reference that serves the *same job* plus a contrasting example.
 2. Run the offline lookup (the small script reads metadata shards; the model does not):
    - `python reference_lookup.py find "survival atmosphere Valheim" --category survival-crafting --limit 3`

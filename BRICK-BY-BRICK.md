@@ -46,6 +46,8 @@ Checkpoint numbering is not a requirement to package five separate releases when
 
 ## 2B. Economy of attention, tokens, downloads and toolchain work
 
+[Production defaults](PRODUCTION-DEFAULTS.md): zero additional out-of-pocket cost by default; reuse authorized entitled source, free engine-native tools and verified free assets. Don't accept bills/trials or seek pirated equivalents. Game size/asset count is not the aesthetic target: choose detail by actual camera, intended fidelity, reuse, measured performance and shipping dependencies.
+
 For storage/compute preflight, bounded native caches, reusable downloads, scratch ownership and safe post-experiment cleanup, follow [RESOURCE-MANAGEMENT.md](RESOURCE-MANAGEMENT.md). Use the [reference catalog](references/README.md) as a queryable warehouse of links, not an image download list. [Reference-to-original](REFERENCE-TO-ORIGINAL.md) is the short source-to-observation-to-original-validation workflow. The coordinator chooses the best suitable available reasoning/vision model; small workers reuse bounded tasks and report privately.
 
 The full library is a warehouse and index, not one giant prompt. At kickoff, first inspect the real project, last checkpoint, engine lock, actual environment and the current user vision. Create a short dependency/production plan for milestones (Foundation -> art -> interaction -> playable brick), not a task to download entire catalogs. Reuse verified tools, assets, documentation and evidence. For a new task, retrieve the relevant minimum; more detail is justified when it is necessary to solve the problem, not by an arbitrary token cap.

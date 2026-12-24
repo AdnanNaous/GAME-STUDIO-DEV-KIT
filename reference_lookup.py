@@ -133,6 +133,24 @@ def stats(items):
             "categories":{c:{"games":counts[c],"still_links":images[c]} for c in sorted(counts)},
             "external_archive_counts_included":False}
 
+def creator_search(query, n=3, root=ROOT):
+    doc = json.loads((root / "next-level-game-art.json").read_text(encoding="utf-8"))
+    words = normal(query).split()
+    results = []
+    for entry in doc["entries"]:
+        title = normal(entry["title"])
+        tags = set(normal(" ".join(entry["tags"])).split())
+        topic = normal(entry["topic"])
+        val = sum(10*(w in title.split()) + 6*(w in tags) + (w in topic.split()) for w in words)
+        if query.strip() and val == 0:
+            continue
+        reviewed = entry["source_form"].startswith("public description")
+        coverage = sum(w in title.split() or w in tags or w in topic.split() for w in words)
+        results.append((coverage, val, reviewed, entry))
+    results.sort(key=lambda t:(-t[0], -t[1], not t[2]))
+    return {"sources":[entry for _,_,_,entry in results[:n]],
+            "note":"Titles-only results require source inspection. Description-based notes are not watched videos/transcripts or proof of proprietary implementation. Use free public links; no media downloaded."}
+
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     cmds=ap.add_subparsers(dest="cmd",required=True)
@@ -140,10 +158,12 @@ def main():
     p=cmds.add_parser("find");p.add_argument("query",nargs="?",default="");p.add_argument("--category");p.add_argument("--limit",type=limit,default=3)
     p=cmds.add_parser("shots");p.add_argument("game");p.add_argument("--offset",type=offset,default=0);p.add_argument("--limit",type=limit,default=3)
     p=cmds.add_parser("surface");p.add_argument("element",choices=sorted(SURFACES))
+    p=cmds.add_parser("creator");p.add_argument("query");p.add_argument("--limit",type=limit,default=3)
     a=ap.parse_args()
     try:
         if a.cmd == "surface":
             result={"source":SURFACES[a.element],"element":a.element,"note":"Reference-only, check actual game/version and select a small set manually; no downloading or copying performed."}
+        elif a.cmd=="creator":result=creator_search(a.query,a.limit)
         else:
             data=read()
             if a.cmd=="stats":result=stats(data)

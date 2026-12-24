@@ -1,3 +1,10 @@
+# Main update — creator shelf, East Asian techniques and verified worker routes (2026-12-24)
+
+- Next Level Game Art: full public Videos tab traversal (77 IDs) and Shorts tab (17 additional unique IDs), 94-entry metadata history. 51 official creator-description/chapter-derived original experiments; remaining 43 title-only records explicitly pending content review. No protected full transcript, audio/video or paid course copied. Bounded `reference_lookup.py creator` search.
+- 22 Japanese/Chinese/Korean professional research/studio routes, contemporary CEDEC/NDC/GDC/SIGGRAPH links and five optional paid book pointers; free-first sources and original tests. No book text or paid access bundled.
+- Free-first production defaults, English fallback, strong coordinator / scoped workers, high-detail masters and measured shipping budgets; explicit no additional payment or license circumvention.
+- Three delegated low-reasoning small worker simulations exposed missing mounted entrypoint, source-access honesty and reference-import risk; added concise fixes and passed a focused small-worker retest. 29 local lookup and resource unit tests pass (16 + 13); see [simulation report](verification/reference-worker-simulation.md). No actual game visual or runtime claims.
+
 # Main update — visual reference library, critique and resource stewardship (2026-12-24)
 
 - 192 Steam games + 3 other-platform gallery entries; 2,713 unique public publisher still URLs across 14 genres/disciplines, sharded searchable metadata only. Artist/worker routes include separate original UI/loading archives. No protected reference binaries, clips, audio, transcripts or proprietary assets redistributed; 16 stills from eight games actually visually inspected and analyzed in original sample review notes.
