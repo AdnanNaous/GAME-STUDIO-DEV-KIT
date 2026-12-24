@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "mode": "owner_review",
+  "kit_revision": "REPLACE_WITH_PINNED_MAIN_REVISION",
+  "plan": [
+    "CP0",
+    "CP1",
+    "CP2"
+  ],
+  "current": "CP0",
+  "status": "awaiting_owner_review",
+  "review_revision": "EXAMPLE_REVIEWED_SOURCE_REVISION",
+  "review_packet": "evidence/CP0/index.md",
+  "approval": null
+}

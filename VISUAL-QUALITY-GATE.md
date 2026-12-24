@@ -7,6 +7,8 @@ Read the project's engine lock, current branch/build, render pipeline, loaded as
 
 ## 1A. Closed-loop visual production — the builder must see its own output
 
+Capture and inspect WIP **during production**, but do not interrupt the owner chat with raw work-in-progress images unless asked. At the completed checkpoint, send one curated multi-view review gallery with full-size originals retained and short motion evidence for animation. Follow [Checkpoint delivery](CHECKPOINT-DELIVERY.md) for scope, compact summaries and gallery organization. For animated menu scenes, loading sequences and intros/outros use [Motion and presentation](MOTION-AND-PRESENTATION.md).
+
 For every visually meaningful artifact or change (character, clothing, hair, prop, environment, camera, lighting, UI, map, animation, VFX or integrated playable scene), perform this loop **during production**, not only at the final release:
 
 1. Preserve the last accepted revision and define a reference-based visual target. Capture the existing actual model/scene/game and note what is wrong. For new work, capture the first blockout.

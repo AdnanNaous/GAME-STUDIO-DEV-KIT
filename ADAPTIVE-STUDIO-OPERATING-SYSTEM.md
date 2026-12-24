@@ -8,6 +8,8 @@ Build a satisfying core loop, initial region and flexible long-term completion g
 
 ## The owner directs scope, cadence and creative decisions
 
+Keep [Checkpoint delivery](CHECKPOINT-DELIVERY.md) as the small shared re-entry card. Pin current kit main once per checkpoint, pass exact task + skill + scope to workers, and update the project's durable state before compaction. Work quietly inside the authorized checkpoint; final review gallery only after inspecting actual output. The owner's decision leads, and explicit continuous mode retains internal review without unnecessary chat interruptions.
+
 The owner decides what to build, the style, how much autonomy to allow, and when to stop. Translate the owner's words, preferences and references into a project-specific production brief, then take initiative on reversible implementation choices. Never impose the kit's personal taste, default genre, camera or delivery schedule on the user's game. A request for a full small game or complete demo means deliver the complete **requested playable experience** (start, controls, objective, authored atmosphere, satisfying loop, ending/retry and actual launch), not five unfinished menu/asset previews. Use internal checkpoints as engineering safeguards, not forced interruptions. A request for a large complete game means plan and implement the requested scope and honest milestones; don't substitute a tiny proof of concept and call it complete.
 
 Choose the owner's requested delivery mode:

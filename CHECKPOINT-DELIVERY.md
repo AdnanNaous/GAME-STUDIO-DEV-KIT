@@ -1,0 +1,31 @@
+# Checkpoint delivery — one scope, real evidence, quiet work
+
+**Read this short card at the start of work, at each checkpoint boundary, and after context compaction.** It complements [START-HERE.md](START-HERE.md) and [BRICK-BY-BRICK.md](BRICK-BY-BRICK.md#2c-user-reviewed-chapters--stop-show-decide-resume). Do not reread the full kit. The project's existing state and current owner's direction remain authoritative.
+
+## 1. Scope and stop contract
+- Default for owner-reviewed development: finish the exact active CP (or meaningful section agreed with the owner), including relevant internal tasks and fixes. Do not skip CP1 to reach CP2, restart accepted work, or interpret a future plan as approval. One active checkpoint; multiple workers may finish independent parts **inside it**.
+- Before assigning work or resuming after compaction, read the project context, current CP/approval state and pinned kit revision. Use the compact worker packet and exact relevant skill; query the catalog rather than loading it. Check for updated main guidance at a new CP or when asked, pin it once for all workers, and reconcile conflicts without changing the engine or existing game.
+- On completion, save recoverable source, reviewed evidence, tests, limitations and next CP in the project's canonical context. Set `awaiting_owner_review`, deliver the review packet once, then STOP. A clear yes/continue in response to the specific proposal authorizes only the next named checkpoint. During work, "continue" means finish the active one. Rework remains in the current CP and invalidates any prior approval of its superseded revision.
+- Continuous/full-demo mode is explicitly owner-authorized, with a recorded endpoint. Internal CPs still save evidence and context; proceed automatically only in that range. Don't force approval interruptions when the owner has explicitly chosen an uninterrupted complete demo. Ask on a material scope, cost, rights, safety or design change, not each technical detail.
+- Optional read-only [checkpoint_gate.py](checkpoint_gate.py): `python checkpoint_gate.py PROJECT/checkpoint-state.json --request CP1`. Adapt [example](examples/checkpoint-state.example.json) to the existing ledger; keep only one canonical checkpoint state (export this small record from the existing state if needed). A STOP or invalid record is not permission to advance. It checks declared approval/sequence only, not actual game quality or authenticity of approvals. A worker must not create or change owner approval records.
+
+## 2. Quiet progress, visual review at the right time
+- Default: acknowledge once, work autonomously, no repetitive tool-call narration, speculative screenshots, routine logs or tutorial-sized explanations. Save technical details in files. At meaningful intermediate sections or after a long interval, send one brief text-only status (done, current, any blocker); continue inside the authorized scope. On a status request give a compact truthful answer, not a new full prompt. Ask immediately when essential owner input is needed.
+- Capture and **inspect actual pixels during production** as required by [VISUAL-QUALITY-GATE.md](VISUAL-QUALITY-GATE.md). The developer/vision reviewer sees rough versions privately; fix flaws before presenting them. A WIP screenshot is not a final result. Avoid sending raw/debug screenshots in the middle of the owner conversation, unless specifically asked. Never hide a consequential blocker or mislead the owner.
+- End-of-CP packet: one concise summary in the owner's preferred language/dialect (English when unknown); code, game/UI language and technical records remain configured separately. Lead with CP ID/status. 2–4 clear changes in player terms; what was verified and what remains; direct download only if verified; one proposed next step. No technical wall of text.
+- Include a single organized **review gallery** as an attachment/link, not a single flattering shot: usually 4–8 distinct representative captures in a contact sheet plus full-size originals in the evidence folder. Expand coverage according to the actual changed features; a large CP can have many images. Use genuine game/runtime screenshots when available, relevant angles, actual UI/settings, player camera and scene details. For model work include silhouette, joints, front/back/side/above/below as useful; for motion include one short native recorded clip or loop. CP0/nonvisual work can use relevant logs/test evidence rather than inventing screenshots; label editor-only vs packaged runtime clearly. Link exact paths, build revision and known limitations. Keep private assets and captures private unless authorized.
+- Send final packet only when useful; if not yet visually verified, mark it pending, don't use a mockup or fake render. Preserve full-size originals and inspect critical detail at native resolution; contact sheets and targeted crops reduce duplicate image tokens, not quality or evidence coverage. Reuse unchanged baseline images and logs by path/hash; do not repeatedly upload frames. Batch captures via native tools/scripts; deduplicate identical views, sample key motion frames and use short clips. Use smaller previews only for diagnostic browsing. Do not claim token savings or FPS without measurements.
+
+## 3. Player-facing presentation is part of the game
+For home menu backgrounds, loading screens, intro/outro, animation and transitions, use [MOTION-AND-PRESENTATION.md](MOTION-AND-PRESENTATION.md). The player should see the actual game's world, identity and intended atmosphere, not a generic generated picture or a beautiful offline render masquerading as gameplay. Do not declare smooth animation based on stills.
+
+## Owner review template
+```text
+CPn — [Ready for review / Blocked / Visual verification pending]
+Changes: [2–4 brief player-visible results]
+Verified: [actual build/input/visual tests; limitations]
+Gallery: [one gallery link/file, originals + clip if applicable]
+Download: [verified pinned artifact, or not available]
+Next: [one named checkpoint]; proceed? 
+```
+In explicit continuous mode replace the question with the next authorized action. Retain evidence and decision in project context, not a growing chat transcript. 

@@ -1,3 +1,10 @@
+# Main update — checkpoint delivery and motion presentation (2026-12-24)
+
+- Short shared re-entry card for coordinators and delegated workers; exact active CP/owner review boundary, explicit continuous scope, English fallback and concise localized owner reports.
+- Private in-production visual review; one curated multi-view final gallery with original captures and motion evidence; no routine WIP image spam or unnecessary repeated reads.
+- Game-native presentation route for seamless menu loops, loading screens, transitions and cinematics; target frame-time and actual playback checks, not still-image claims.
+- Read-only checkpoint gate with 15 passing structural tests, including skipped CP, stale/missing approval, and continuous endpoint. No runtime/visual validation claimed. The v3.2 release archive is unchanged; refresh main guidance separately.
+
 # v3.2 — Adaptive studio production, fidelity and player experience
 
 - Searchable technique dictionary: 127 distinct techniques across 12 domains, use/verify notes, dependency-free keyword lookup with nine passing tests. Designed for flexible composition rather than forced styles.
