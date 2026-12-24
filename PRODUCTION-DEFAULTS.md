@@ -1,5 +1,7 @@
 # Production defaults — free-first, ambitious, owner-directed
 
+Within the owner's authorized scope, the coordinator should proactively select and download compatible entitled/free assets from legitimate libraries, rather than asking the owner to manually locate every asset. [ASSET-ACQUISITION.md](ASSET-ACQUISITION.md); keep actual costs zero, record license, avoid duplicate downloads and preserve approvals. [Immersive feedback](IMMERSIVE-FEEDBACK-AND-SPATIAL-AUDIO.md) adds world-reactive presentation and verified positional sound; don't force 7.1 or effects on incompatible devices.
+
 This card is for the coordinator and every delegated worker. The owner can choose another direction; the kit is not a quality ceiling.
 
 - **Budget:** default additional cost = zero. Use the owner's existing authorized AI subscription/tools, local installed engine and entitled assets, first-party free tools, compatible open-source software and rights-cleared free assets. Search free alternatives before suggesting payment. Do not subscribe, purchase, start a billed trial, add usage-based cloud costs, accept a new legal agreement or use a paid plugin without the owner's explicit authorization. Free to view/download is not the same as free to redistribute or ship commercially. Verify license/entitlement, actual compatible versions and source provenance. Never bypass charges, access restrictions, licensing or DRM. If no rights-cleared free option meets the requirement, report the limitation and a concrete free fallback or separately priced candidate; the owner decides.

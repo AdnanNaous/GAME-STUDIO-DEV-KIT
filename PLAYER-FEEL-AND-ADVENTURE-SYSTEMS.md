@@ -1,4 +1,6 @@
 # Player feeling into game systems
+
+Use [Immersive feedback and spatial audio](IMMERSIVE-FEEDBACK-AND-SPATIAL-AUDIO.md) for weather/reactive HUD/lens, device-aware positional audio/occlusion and coordinated confirmed event feedback. Do not force generic shake or uniform mono/upmixed channels. Actual gameplay, directional listening and measured performance are the acceptance evidence.
 **Route:** atmosphere, game feel, pacing, exploration, combat, environmental storytelling, living hubs, adaptive audio, player feedback. Read only the relevant route. Use the existing engine, design bible and player audience.
 
 ## Start with the actual player's words

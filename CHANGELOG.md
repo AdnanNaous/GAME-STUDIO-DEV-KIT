@@ -1,3 +1,9 @@
+# Main update — reactive in-game presentation, spatial audio and asset acquisition (2026-12-24)
+
+- Autonomous free-first, authorized Fab/Unity/Godot asset candidate search and selected import: preview, rights/compatibility, resource preflight, reusable caches and verified native integration. No bulk downloads or paid commitments.
+- Native event-driven reactive UI/lens, weather/contact/camera, stable focus/hit targets, accessible reduced motion, real player input and synchronized audio/VFX. Sound source channels are distinct from device output; spatial panning/headphones and supported surround (including 7.1) require actual routing and listening checks, not upmix labels.
+- Official UE, Unity and Godot native API/reference routes and target-testing checklist; no live engine, audio device or runtime test claimed by this documentation update.
+
 # Main update — creator shelf, East Asian techniques and verified worker routes (2026-12-24)
 
 - Next Level Game Art: full public Videos tab traversal (77 IDs) and Shorts tab (17 additional unique IDs), 94-entry metadata history. 51 official creator-description/chapter-derived original experiments; remaining 43 title-only records explicitly pending content review. No protected full transcript, audio/video or paid course copied. Bounded `reference_lookup.py creator` search.
