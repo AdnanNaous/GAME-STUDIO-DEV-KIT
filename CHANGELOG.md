@@ -1,3 +1,11 @@
+# Main update — visual reference library, critique and resource stewardship (2026-12-24)
+
+- 192 Steam games + 3 other-platform gallery entries; 2,713 unique public publisher still URLs across 14 genres/disciplines, sharded searchable metadata only. Artist/worker routes include separate original UI/loading archives. No protected reference binaries, clips, audio, transcripts or proprietary assets redistributed; 16 stills from eight games actually visually inspected and analyzed in original sample review notes.
+- 40 task-routed professional talks, written articles and native-engine guides with original transfer experiments; verified actual UI archive links, 13 game-specific media routes, reviews and public written/slides observations. Video abstracts are not claims of full video viewing or transcripts.
+- Reference-to-original critique rubric, comparison workflow, high-capability coordinator + small scoped workers, approximately 2–5 quiet updates per substantial authorized session; final gallery only actual accepted project output. Owner-reviewed CP stops preserved.
+- Safe resource stewardship: measured RAM/VRAM/disk space, SSD write endurance vs RAM usage, shared downloads/caches, one heavy job, owner-authorized disposable scratch cleanup and read-only bounded resource audit.
+- 27 local structural/CLI library and audit unit tests passed (14 reference lookup, 13 resource audit); actual catalog lookup tested. No real hardware/engine/visual output certification. Full v3.2 archive unchanged; refresh main separately.
+
 # Main update — checkpoint delivery and motion presentation (2026-12-24)
 
 - Short shared re-entry card for coordinators and delegated workers; exact active CP/owner review boundary, explicit continuous scope, English fallback and concise localized owner reports.

@@ -7,6 +7,8 @@ Read the project's engine lock, current branch/build, render pipeline, loaded as
 
 ## 1A. Closed-loop visual production — the builder must see its own output
 
+Use [reference-to-original](REFERENCE-TO-ORIGINAL.md) for matched genre/camera/screen-role comparisons and explicit visual critique. Consult [sample reviewed comparisons](REFERENCE-SAMPLE-REVIEW.md) for examples, [reference catalog](references/README.md) for publisher still links and [learning sources](REFERENCE-LEARNING-SOURCES.md) for real UI/reference captures, developer talks and reviews. Separate the internal reference board and diagnostic captures from the final owner gallery; compare visible properties and transfer principles, never reproduce proprietary design. Motion and technical performance require real recordings and target-device measurements, not screenshot similarity.
+
 Capture and inspect WIP **during production**, but do not interrupt the owner chat with raw work-in-progress images unless asked. At the completed checkpoint, send one curated multi-view review gallery with full-size originals retained and short motion evidence for animation. Follow [Checkpoint delivery](CHECKPOINT-DELIVERY.md) for scope, compact summaries and gallery organization. For animated menu scenes, loading sequences and intros/outros use [Motion and presentation](MOTION-AND-PRESENTATION.md).
 
 For every visually meaningful artifact or change (character, clothing, hair, prop, environment, camera, lighting, UI, map, animation, VFX or integrated playable scene), perform this loop **during production**, not only at the final release:

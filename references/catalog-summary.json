@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "snapshot": "2026-12-24",
+  "steam_games": 192,
+  "other_platform_reference_entries": 3,
+  "unique_publisher_still_links": 2713,
+  "categories": {
+    "action-adventure": {
+      "games": 17,
+      "still_links": 173
+    },
+    "arpg-loot": {
+      "games": 12,
+      "still_links": 173
+    },
+    "cozy-sim": {
+      "games": 12,
+      "still_links": 177
+    },
+    "dark-horror": {
+      "games": 15,
+      "still_links": 152
+    },
+    "fps-retro": {
+      "games": 16,
+      "still_links": 215
+    },
+    "hand-drawn-platform": {
+      "games": 16,
+      "still_links": 215
+    },
+    "open-world-rpg": {
+      "games": 15,
+      "still_links": 187
+    },
+    "puzzle-narrative": {
+      "games": 13,
+      "still_links": 95
+    },
+    "racing-sports": {
+      "games": 11,
+      "still_links": 393
+    },
+    "roguelite": {
+      "games": 12,
+      "still_links": 147
+    },
+    "souls-melee": {
+      "games": 12,
+      "still_links": 125
+    },
+    "strategy-management": {
+      "games": 15,
+      "still_links": 208
+    },
+    "stylized-rpg": {
+      "games": 15,
+      "still_links": 155
+    },
+    "survival-crafting": {
+      "games": 14,
+      "still_links": 298
+    }
+  },
+  "skipped": [
+    {
+      "title": "God of War",
+      "reason": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "image_binaries_included": false,
+  "individual_visual_review_count": 16,
+  "source_notes": "Third-party archives linked separately; their counts are not added. No screenshot classification by visual content is asserted."
+}
