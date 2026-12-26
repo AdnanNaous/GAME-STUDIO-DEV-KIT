@@ -4,6 +4,8 @@ description: Select and verify bounded Godot or Unity native game tasks (UI, inp
 ---
 
 # Native foundations: Godot or Unity
+
+**Rendering rescue:** [AAA rendering upgrade](../../AAA-RENDERING-UPGRADE.md) provides the complete master prompt and backend-specific fallbacks. Preserve the project's existing rendering method/pipeline; verify actual target export/runtime and never assume Forward+/HDRP features on mobile or Compatibility/URP.
 Read only the section matching the project's locked engine. Do not install both engines or replace a working architecture. This is original guidance, not an executable add-on or claim of a live integration.
 
 ## Godot 4.x

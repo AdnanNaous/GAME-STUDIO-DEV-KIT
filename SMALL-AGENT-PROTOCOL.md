@@ -1,5 +1,7 @@
 # SMALL-AGENT-PROTOCOL — one task, one route, real evidence
 
+Rendering rescue worker: choose one scoped responsibility through [AAA rendering upgrade](AAA-RENDERING-UPGRADE.md) (lighting/materials, shadows/reflections, depth/atmosphere, temporal/post or measurement). Keep the locked renderer; coordinator owns shared settings and integration. Return matched before/after captures and actual profiling or clearly marked pending evidence. Never globally wet a street to demonstrate reflection quality.
+
 Settlement worker: read [layout and navigation](SETTLEMENT-LAYOUT-AND-NAVIGATION.md), return exact scaled plan and audit findings, plus native collision/path evidence or label unavailable. Atmosphere/menu worker: [layered atmosphere and checkpoint menu](ATMOSPHERE-AND-CHECKPOINT-MENU.md); keep approved UI/sky, use actual game scene and save state; output only final native evidence. Build captain integrates; no falsely green native gate.
 
 Asset worker: use [asset acquisition](ASSET-ACQUISITION.md), return shortlist and exact licenses/IDs, coordinator batches compatible authorized imports based on measured headroom. UI/audio/feedback worker: [immersive feedback](IMMERSIVE-FEEDBACK-AND-SPATIAL-AUDIO.md) — confirmed event sync, stable interaction targets, accessible motion/volume and actual device verification; no movie-only proof or fake 7.1.

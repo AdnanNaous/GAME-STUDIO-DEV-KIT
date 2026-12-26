@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "example_only": true,
+  "status": "unverified",
+  "project": null,
+  "baseline_commit": null,
+  "candidate_commit": null,
+  "engine": {
+    "name": null,
+    "version": null,
+    "renderer": null,
+    "backend": null
+  },
+  "target_devices": [],
+  "capture_conditions": {
+    "scene": null,
+    "camera_position": null,
+    "camera_rotation": null,
+    "fov": null,
+    "pose": null,
+    "time_or_seed": null,
+    "weather": null,
+    "exposure_method": null,
+    "exposure_settings": null,
+    "quality_preset": null,
+    "width": null,
+    "height": null,
+    "internal_render_scale": null,
+    "intentional_changes": []
+  },
+  "comparisons": [
+    {
+      "id": "outdoor_dry",
+      "before": null,
+      "after": null,
+      "full_resolution_inspected": false,
+      "phone_size_inspected": false,
+      "notes": null
+    },
+    {
+      "id": "interior",
+      "before": null,
+      "after": null,
+      "full_resolution_inspected": false,
+      "phone_size_inspected": false,
+      "notes": null
+    },
+    {
+      "id": "material_closeup",
+      "before": null,
+      "after": null,
+      "full_resolution_inspected": false,
+      "phone_size_inspected": false,
+      "notes": null
+    },
+    {
+      "id": "character_or_foliage",
+      "before": null,
+      "after": null,
+      "full_resolution_inspected": false,
+      "phone_size_inspected": false,
+      "notes": null
+    },
+    {
+      "id": "reflection_angle_and_offscreen",
+      "before": null,
+      "after": null,
+      "full_resolution_inspected": false,
+      "phone_size_inspected": false,
+      "notes": null
+    },
+    {
+      "id": "world_depth",
+      "before": null,
+      "after": null,
+      "full_resolution_inspected": false,
+      "phone_size_inspected": false,
+      "notes": null
+    },
+    {
+      "id": "motion_clip",
+      "before": null,
+      "after": null,
+      "full_resolution_inspected": false,
+      "phone_size_inspected": false,
+      "notes": null
+    }
+  ],
+  "feature_audit": [
+    {
+      "feature": "HDRI_image_lighting",
+      "status": "not_assessed",
+      "source_paths": [],
+      "tier": null,
+      "evidence": [],
+      "fallback_or_reason": null
+    },
+    {
+      "feature": "physically_based_materials",
+      "status": "not_assessed",
+      "source_paths": [],
+      "tier": null,
+      "evidence": [],
+      "fallback_or_reason": null
+    },
+    {
+      "feature": "normal_maps",
+      "status": "not_assessed",
+      "source_paths": [],
+      "tier": null,
+      "evidence": [],
+      "fallback_or_reason": null
+    },
+    {
+      "feature": "roughness_maps",
+      "status": "not_assessed",
+      "source_paths": [],
+      "tier": null,
+      "evidence": [],
+      "fallback_or_reason": null
+    },
+    {
+      "feature": "contact_shadows",
+      "status": "not_assessed",
+      "source_paths": [],
+      "tier": null,
+      "evidence": [],
+      "fallback_or_reason": null
+    },
+    {
+      "feature": "atmospheric_depth",
+      "status": "not_assessed",
+      "source_paths": [],
+      "tier": null,
+      "evidence": [],
+      "fallback_or_reason": null
+    },
+    {
+      "feature": "reflections",
+      "status": "not_assessed",
+      "source_paths": [],
+      "tier": null,
+      "evidence": [],
+      "fallback_or_reason": null
+    },
+    {
+      "feature": "cinematic_tone_mapping",
+      "status": "not_assessed",
+      "source_paths": [],
+      "tier": null,
+      "evidence": [],
+      "fallback_or_reason": null
+    },
+    {
+      "feature": "subtle_bloom",
+      "status": "not_assessed",
+      "source_paths": [],
+      "tier": null,
+      "evidence": [],
+      "fallback_or_reason": null
+    },
+    {
+      "feature": "temporal_antialiasing",
+      "status": "not_assessed",
+      "source_paths": [],
+      "tier": null,
+      "evidence": [],
+      "fallback_or_reason": null
+    },
+    {
+      "feature": "velocity_based_motion_blur",
+      "status": "not_assessed",
+      "source_paths": [],
+      "tier": null,
+      "evidence": [],
+      "fallback_or_reason": null
+    },
+    {
+      "feature": "other_relevant_postprocessing",
+      "status": "not_assessed",
+      "source_paths": [],
+      "tier": null,
+      "evidence": [],
+      "fallback_or_reason": null
+    },
+    {
+      "feature": "scalability",
+      "status": "not_assessed",
+      "source_paths": [],
+      "tier": null,
+      "evidence": [],
+      "fallback_or_reason": null
+    }
+  ],
+  "profiling": {
+    "route": null,
+    "warmup_seconds": null,
+    "measurement_duration_seconds": null,
+    "baseline": [],
+    "candidate": [],
+    "notes": null
+  },
+  "profiling_sample_fields": [
+    "device",
+    "resolution",
+    "render_scale",
+    "quality_preset",
+    "median_frame_ms",
+    "p95_frame_ms",
+    "p99_frame_ms",
+    "cpu_frame_ms",
+    "gpu_frame_ms",
+    "peak_ram_mb",
+    "peak_vram_mb",
+    "thermal_observations",
+    "hitches",
+    "unavailable_measurements"
+  ],
+  "gameplay_regressions": [
+    {
+      "test": "input_and_camera",
+      "status": "not_run",
+      "evidence": null
+    },
+    {
+      "test": "collision_and_navigation",
+      "status": "not_run",
+      "evidence": null
+    },
+    {
+      "test": "ui_readability",
+      "status": "not_run",
+      "evidence": null
+    },
+    {
+      "test": "save_and_load",
+      "status": "not_run",
+      "evidence": null
+    },
+    {
+      "test": "settings_and_accessibility",
+      "status": "not_run",
+      "evidence": null
+    },
+    {
+      "test": "scene_transitions_and_temporal_reset",
+      "status": "not_run",
+      "evidence": null
+    },
+    {
+      "test": "target_build_launch",
+      "status": "not_run",
+      "evidence": null
+    }
+  ],
+  "visual_gate": "pending",
+  "performance_gate": "pending",
+  "gameplay_gate": "pending",
+  "limitations": [],
+  "rollback": null,
+  "next_checkpoint": null
+}

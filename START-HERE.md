@@ -1,5 +1,7 @@
 # GAME STUDIO DEV KIT — Start here
 
+**Cheap, flat, plasticky, AI-looking graphics or reflection requests:** [AAA rendering upgrade](AAA-RENDERING-UPGRADE.md) contains the complete master prompt, material/light/reflection diagnostics, engine-native fallback matrix, scalability and phone-size comparison contract. Keep the existing art, gameplay and renderer; never add blanket wetness to fake reflections. Use only when the task is visually relevant.
+
 **Settlement, atmosphere and menu:** [layout and navigation](SETTLEMENT-LAYOUT-AND-NAVIGATION.md) covers street/parcel/door constraints, native path proof and a compact planar audit; [layered atmosphere & checkpoint menu](ATMOSPHERE-AND-CHECKPOINT-MENU.md) covers realistic fog/smoke/vegetation/occupancy and actual save-to-menu transitions. Select only if relevant.
 
 **For assets and immersive feedback:** [Autonomous asset acquisition](ASSET-ACQUISITION.md) routes authorized free Fab/Unity/Godot library searches, compatibility/rights/preflight and imports. [Immersive feedback and spatial audio](IMMERSIVE-FEEDBACK-AND-SPATIAL-AUDIO.md) covers world-driven reactive HUD/lens effects, synchronized event feedback, headphone/stereo and supported 5.1/7.1, measured actual device testing. Use only the applicable route; no generic effects stack.

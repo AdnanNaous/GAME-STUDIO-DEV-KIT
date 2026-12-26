@@ -1,3 +1,9 @@
+# Main update — AAA rendering rescue and matched visual evidence (2026-12-26)
+
+- Preserved original rendering brief and expanded it into a complete copy-ready production prompt covering HDRI/IBL, PBR and map/color correctness, physically plausible reflections without blanket wetness, grounding/shadows, geometry/atmosphere, filmic output, temporal AA, actual velocity-based blur, scalable native rendering and gameplay regression.
+- Version-aware Unreal, Unity, Godot and Three.js/web routes, with honest feature fallbacks and 2D/2.5D alternatives; linked from shared production, visual gate, worker and native skill entrypoints.
+- Matched actual screenshot, phone-size and motion review plus a blank example evidence manifest; actual implementation, visual improvement and target-device performance remain project-specific and unverified. Existing v3.2 full release archive unchanged.
+
 # Main update — believable settlements and checkpoint-linked atmosphere (2026-12-24)
 
 - Plan streets, parcels, entrances, access, NPC occupancy and circulation before decoration. Read-only convex-footprint/corridor/graph audit, example and seeded illustrative generator; 17 synthetic tests passed including 20 generated 12-building plans. Actual collision/navmesh, visual, vertical and runtime testing still required.

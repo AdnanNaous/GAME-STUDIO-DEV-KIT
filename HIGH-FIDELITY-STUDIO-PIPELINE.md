@@ -1,5 +1,7 @@
 # High-fidelity production pipeline: from feeling to shipped scene
 
+For an existing game with cheap-looking rendering, use [AAA rendering upgrade](AAA-RENDERING-UPGRADE.md) as the technical rescue prompt and native renderer decision route: calibrated HDRI/PBR, contact/shadow/reflection quality, lighting/atmosphere, temporal stability, restrained post and measured scalable performance. Preserve prior gameplay and art identity.
+
 Use [asset acquisition](ASSET-ACQUISITION.md) to autonomously choose compatible free/entitled resources and [immersive feedback](IMMERSIVE-FEEDBACK-AND-SPATIAL-AUDIO.md) for world-event-driven screen, camera and positional audio. Avoid duplicating downloads or blanket quality restrictions; measured hardware and gameplay guide the choices.
 
 [Production defaults](PRODUCTION-DEFAULTS.md) and [Resource management](RESOURCE-MANAGEMENT.md) are shared constraints: preserve high-detail editable masters and use measured LODs, instancing, texture streaming/compression, relevant cooked content and platform compression. Shipping GB does not equal game quality or GPU frame time. Use free native workflows unless owner authorizes additional cost. See [Next Level Game Art](NEXT-LEVEL-GAME-ART.md) for task-routed modular/material/fidelity study and [East Asian tech references](EAST-ASIAN-TECH-REFERENCES.md) for current studio methods.

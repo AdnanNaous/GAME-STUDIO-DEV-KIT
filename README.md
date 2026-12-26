@@ -1,5 +1,7 @@
 # GAME STUDIO DEV KIT
 
+**Rendering rescue:** [AAA rendering upgrade](AAA-RENDERING-UPGRADE.md) — copy-ready Claude/ChatGPT/Codex prompt, renderer-specific techniques, matched before/after and real-time evidence. Current on main; release ZIP remains separately versioned.
+
 [![DOWNLOAD FULL KIT](https://img.shields.io/badge/DOWNLOAD-FULL%20KIT-238636?style=for-the-badge&logo=github)](https://github.com/AdnanNaous/GAME-STUDIO-DEV-KIT/releases/latest/download/GAME-STUDIO-DEV-KIT-FULL.zip)
 
 One complete game development archive: 422 skill folders, assets, guides, engine-aware routing and playable examples. Build complete connected experiences brick by brick. **Main contains current lightweight guidance; the full release archive is versioned separately.**

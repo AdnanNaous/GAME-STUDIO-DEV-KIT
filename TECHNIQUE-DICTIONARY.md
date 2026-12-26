@@ -1,4 +1,6 @@
 # Technique dictionary — select, combine, build
+
+For "looks cheap", "AAA rendering", "better reflections" or "more depth", use [AAA rendering upgrade](AAA-RENDERING-UPGRADE.md) for a complete implementation/diagnosis and evidence route. The technique dictionary remains a discovery tool, not a preset.
 127 distinct technique records, 12 domains. This is **not a set of styles to choose once and stay locked into**, a model-specific instruction list or a claim that every technique was implemented. It is an optional searchable vocabulary of game production building blocks: combine them creatively based on the actual player's desired experience. A massive open world and a small portrait-based visual novel may need completely different subsets. A technique may apply across genres and visual styles; selection should be justified by a concrete benefit, not counts.
 
 Each row has an ID, domain, name, search aliases, use case and an observable verification criterion. Use the dictionary to translate informal descriptions ("looks cheap", "feel like I live there", "more atmospheric", "motion feels wrong") into candidate production work. Translate non-English natural language into meaningful English technical search terms; lookup is lexical, not semantic AI. The AI model is responsible for context and choosing the right techniques; exact keyword ranking is discovery only.

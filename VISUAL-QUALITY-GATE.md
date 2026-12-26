@@ -1,5 +1,7 @@
 # Visual quality gate — proof before claims
 
+For renderer-wide fidelity upgrades, apply [AAA rendering upgrade](AAA-RENDERING-UPGRADE.md) alongside this gate. Preserve the same camera and game state, inspect original pixels and phone-size pairs, test temporal effects in motion, and distinguish dry reflections from actual wetness. Document capability fallbacks and measured frame time; do not confuse phone-size image review with device testing.
+
 For settlements, menu backgrounds or walkable hubs, require [logical layout/native navigation](SETTLEMENT-LAYOUT-AND-NAVIGATION.md) and [atmosphere/save-aware menu](ATMOSPHERE-AND-CHECKPOINT-MENU.md): overhead and rear views, footprint and route audit, actual player/NPC nav and door tests, fog/readability and true save transition clips. A single front-facing menu shot cannot establish spatial validity.
 
 This is a required gate for visual changes, not a new engine or artistic template. If no visual task is active, do not load these details. A copied skill, asset count, generated concept image, edited value, successful build or test is not proof of a visual improvement.
