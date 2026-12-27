@@ -2,6 +2,8 @@
 
 **Read this short card at the start of work, at each checkpoint boundary, and after context compaction.** It complements [START-HERE.md](START-HERE.md) and [BRICK-BY-BRICK.md](BRICK-BY-BRICK.md#2c-user-reviewed-chapters--stop-show-decide-resume). Do not reread the full kit. The project's existing state and current owner's direction remain authoritative.
 
+**Mandatory hardware gate:** before a heavy task and at the checkpoint boundary, apply [workstation safety](RESOURCE-MANAGEMENT.md#0-mandatory-workstation-safety-gate--ssd-memory-thermals-and-active-work). Record projected peak space/reserve, actual or unavailable host-write delta, logical growth, temperatures/warnings, one-heavy-job ownership and retained outputs. Stop launching heavy work on critical warnings or exhausted budgets; preserve recoverable state and notify the owner. Never delete global caches, source or saves, or rerun identical heavy operations to manufacture evidence. Retain the playable checkpoint requirement.
+
 ## 1. Scope and stop contract
 
 Apply [PRODUCTION-DEFAULTS.md](PRODUCTION-DEFAULTS.md) throughout: no additional paid costs by default, owner-defined language/art/scope, and actual target performance without arbitrary detail restrictions. Small workers must not grant permissions or report a source as inspected unless they actually inspected its relevant content.

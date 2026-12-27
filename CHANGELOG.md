@@ -1,3 +1,9 @@
+# Main update — mandatory hardware safety and SSD write stewardship (2026-12-27)
+
+- Required read-only per-volume preflight and safe-stop gate for every heavy job; distinguish host writes from logical file growth and check device-specific health, firmware and thermal evidence without write/stress benchmarks.
+- Bounded jobs, incremental caches and playable build preservation, no needless reimports or repackaging, no unauthorized cleanup or device configuration changes; stop new heavy work on critical warnings, insufficient space or exhausted budgets.
+- Integrated into entrypoint, production defaults, checkpoint delivery and README. Existing content and release archives retained. Documentation only, not a guarantee of hardware health or zero wear.
+
 # Main update — AAA rendering rescue and matched visual evidence (2026-12-26)
 
 - Preserved original rendering brief and expanded it into a complete copy-ready production prompt covering HDRI/IBL, PBR and map/color correctness, physically plausible reflections without blanket wetness, grounding/shadows, geometry/atmosphere, filmic output, temporal AA, actual velocity-based blur, scalable native rendering and gameplay regression.
