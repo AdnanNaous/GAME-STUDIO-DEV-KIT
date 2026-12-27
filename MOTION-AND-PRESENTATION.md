@@ -1,5 +1,7 @@
 # Motion and presentation — game-native, consistent, measured
 
+**Character locomotion is a dedicated mandatory route when relevant:** [Biomechanics and locomotion](BIOMECHANICS-AND-LOCOMOTION.md) defines research-before-keyframes, per-gait parameters, anatomical limits, contact-aware IK/FK, pelvis–torso/head coordination, delayed limb follow-through and automated foot-slip, joint-snap and seam tests. Use it alongside the movement acceptance below.
+
 For live or cached last-checkpoint menu backgrounds, actual hub scenes, layered fog/smoke and accurate Continue handoff, read [atmosphere and checkpoint menus](ATMOSPHERE-AND-CHECKPOINT-MENU.md). Use save-linked previews and actual verified game state, not camera-only scenery or fake loading.
 
 When the presentation responds to rain, gusts, contacts, impacts, player state or nearby sound, use [IMMERSIVE-FEEDBACK-AND-SPATIAL-AUDIO.md](IMMERSIVE-FEEDBACK-AND-SPATIAL-AUDIO.md). Test state transitions in actual play, synchronized source direction, device-aware audio and reduced-motion/input stability rather than decorative UI shake.
