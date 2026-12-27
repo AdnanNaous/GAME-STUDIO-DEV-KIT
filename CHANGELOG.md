@@ -1,3 +1,9 @@
+# Main update — biomechanics-driven locomotion and motion QA (2026-12-27)
+
+- Research-before-keyframes production prompt: gait parameters, anatomical rig limits, planted IK / hip-led FK recovery, pelvis–torso counter-rotation, head stabilization, shoulder/elbow/wrist overlap.
+- Engine-aware automated QA requirements with explicit contact-frame foot drift, ground penetration, joint safety, angular spikes, loop position/velocity, travel consistency and IK-reach checks; positive/negative fixtures, runtime scenarios and measurable evidence.
+- Linked from README, Start Here and Motion and Presentation. Documentation and acceptance contract published; actual character implementation, engine test and full release ZIP unchanged.
+
 # Main update — mandatory hardware safety and SSD write stewardship (2026-12-27)
 
 - Required read-only per-volume preflight and safe-stop gate for every heavy job; distinguish host writes from logical file growth and check device-specific health, firmware and thermal evidence without write/stress benchmarks.
