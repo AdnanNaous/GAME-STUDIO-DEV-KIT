@@ -1,5 +1,7 @@
 # Biomechanics-driven character locomotion — better movement
 
+Extended [embodied motion route](research/EMBODIED-MOTION.md): distinct body physics, grounded input, authored motion, arm counter-swing, forearm/wrist/fingers, load-aware muscle correctives, joint/ground constraints and jump/platform landing verification. Use the source-linked research and diagnostic tests without claiming anatomical simulation.
+
 Use this route whenever an existing or new game needs walk, jog, sprint, crouch, strafe, climb, stair, turn, start/stop, landing or locomotion transitions. The goal is authored, responsive, believable motion, not a universal realistic animation preset. Keep the current engine, gameplay, rig and art direction. This is a production contract for the agent, not a claim that a game has already been animated.
 
 ## 1. Required original brief

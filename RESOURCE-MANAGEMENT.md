@@ -1,5 +1,7 @@
 # Resource management — preserve hardware, disk space, and creative quality
 
+**Runtime world safety is separate from workstation safety:** [Streaming and persistent world](research/STREAMING-WORLD.md) is mandatory for world-heavy projects. Diagnose camera-turn hitches, separate logical simulation from asset residency and visibility, profile allocation/VRAM/RAM and frame tails, enforce in-flight budgets and avoid churn. Preserve player-visible quality and world state.
+
 Read this short route at setup, before a heavy task, after a failure, and at each checkpoint. It applies to the coordinator and workers. Use the actual machine and installed engine; no generic settings override safety or the project's visual target.
 
 ## 0. Mandatory workstation safety gate — SSD, memory, thermals, and active work

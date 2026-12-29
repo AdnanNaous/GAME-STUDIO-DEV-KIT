@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "task": "one narrow worker task",
+  "engine": "existing engine and version; do not switch",
+  "source_checkpoint": "record existing playable commit/build",
+  "route": "research/STREAMING-WORLD.md",
+  "read_only_references": [
+    "research/sources.json",
+    "research/visuals/streaming-world.svg",
+    "research/fixtures/world_streaming.py"
+  ],
+  "scope": {
+    "allowed_files": [],
+    "forbidden": "unrelated source, private player data, release settings and global renderer changes",
+    "hardware": "existing budget; one heavy workload, no blanket caches/large downloads"
+  },
+  "required_evidence": {
+    "before": [
+      "matched native capture",
+      "frame timings",
+      "memory and load traces"
+    ],
+    "after": [
+      "same route",
+      "failure case",
+      "exact changes",
+      "actual native build if feasible"
+    ],
+    "limitations": "mark any missing native test as pending"
+  },
+  "handoff": "Return paths, source IDs/license, measured values, changed files, reproducible tests, risks, and pending work. Do not self-declare visual quality."
+}

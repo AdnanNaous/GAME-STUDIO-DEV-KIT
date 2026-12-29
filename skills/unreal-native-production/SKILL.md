@@ -5,6 +5,8 @@ description: Connect Codex or Claude to Unreal Engine 5.9 with official Unreal M
 
 # Unreal Native Production — agent workflow (2026-12-22)
 
+**Production Research Lab:** [streaming/world lifecycle](../../research/STREAMING-WORLD.md) is mandatory for world-heavy projects; use [character craft, embodied motion, landscape and UI routes](../../research/README.md), native engine profiling, official source links, and isolated diagnostic fixtures. Preserve actual renderer, do not force extra plugins, and never link or copy third-party assets without checking rights.
+
 **Rendering rescue:** [AAA rendering upgrade](../../AAA-RENDERING-UPGRADE.md) provides the full engine-aware master prompt and same-view/temporal/performance review. Use current native renderer features and measured scalability; no automatic Lumen, Nanite or ray-tracing enablement.
 
 Prefer the official UE 5.9 integration before community bridges. This is a project skill and reviewed source catalog, **not a bundled engine, marketplace payload, tested third-party binary, permission grant, or promise of successful compilation**. Follow the project-specific design and engine lock. Apply only relevant tools, confirm actual support on the installed version, and work in a backed-up branch.

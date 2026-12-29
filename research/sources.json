@@ -1,0 +1,656 @@
+{
+  "schema_version": 1,
+  "reviewed": "2026-12-29",
+  "purpose": "Route source knowledge to the smallest suitable agent. No third-party assets or copyrighted book files are embedded.",
+  "sources": [
+    {
+      "title": "retopology",
+      "url": "https://docs.blender.org/manual/en/5.0/modeling/meshes/retopology.html",
+      "routes": [
+        "character"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "multiresolution",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/multiresolution.html",
+      "routes": [
+        "character"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "baking",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/baking.html",
+      "routes": [
+        "character"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "curves sculpt",
+      "url": "https://docs.blender.org/manual/en/5.3/sculpt_paint/curves_sculpting/introduction.html",
+      "routes": [
+        "character"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "shape keys",
+      "url": "https://docs.blender.org/manual/en/5.3/animation/shape_keys/introduction.html",
+      "routes": [
+        "character"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "stylized character workflow",
+      "url": "https://studio.blender.org/training/stylized-character-workflow/",
+      "routes": [
+        "character"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "Rain v3",
+      "url": "https://studio.blender.org/characters/rain/v3/",
+      "routes": [
+        "character"
+      ],
+      "kind": "licensed-asset-candidate",
+      "distribution": "CC-BY rig, link only; credit Blender Foundation and verify exact version and script trust."
+    },
+    {
+      "title": "Snow v4",
+      "url": "https://studio.blender.org/characters/snow/v4/",
+      "routes": [
+        "character"
+      ],
+      "kind": "licensed-asset-candidate",
+      "distribution": "CC-BY rig, link only; credit Blender Foundation and verify exact version and script trust."
+    },
+    {
+      "title": "Storm v1",
+      "url": "https://studio.blender.org/characters/storm/v1/",
+      "routes": [
+        "character"
+      ],
+      "kind": "licensed-asset-candidate",
+      "distribution": "CC-BY rig, link only; credit Blender Foundation and verify exact version and script trust."
+    },
+    {
+      "title": "skeletal mesh pipeline",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine?application_version=5.9",
+      "routes": [
+        "character"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "skeletal LODs",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/skeletal-mesh-lods-in-unreal-engine",
+      "routes": [
+        "character"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "groom scalability",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/groom-scalability-and-performance-with-unreal-engine",
+      "routes": [
+        "character"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "cards and meshes",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-cards-and-meshes-for-grooms-in-unreal-engine",
+      "routes": [
+        "character"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "OpenSim inverse dynamics workflow",
+      "url": "https://opensimconfluence.atlassian.net/wiki/spaces/OpenSim/pages/53088203",
+      "routes": [
+        "motion"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "OpenSim 4 peer-reviewed paper",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1006223",
+      "routes": [
+        "motion"
+      ],
+      "kind": "research-paper",
+      "distribution": "Link to research; respect publication and dataset rights. No raw participant data."
+    },
+    {
+      "title": "Gait muscle contributions",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4423744/",
+      "routes": [
+        "motion"
+      ],
+      "kind": "research-paper",
+      "distribution": "Link to research; respect publication and dataset rights. No raw participant data."
+    },
+    {
+      "title": "arm-swing biomechanics",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2817299/",
+      "routes": [
+        "motion"
+      ],
+      "kind": "research-paper",
+      "distribution": "Link to research; respect publication and dataset rights. No raw participant data."
+    },
+    {
+      "title": "individual finger flexion",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23177673/",
+      "routes": [
+        "motion"
+      ],
+      "kind": "research-paper",
+      "distribution": "Link to research; respect publication and dataset rights. No raw participant data."
+    },
+    {
+      "title": "hand tendon coupling",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0121712",
+      "routes": [
+        "motion"
+      ],
+      "kind": "research-paper",
+      "distribution": "Link to research; respect publication and dataset rights. No raw participant data."
+    },
+    {
+      "title": "landing biomechanics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10776901/",
+      "routes": [
+        "motion"
+      ],
+      "kind": "research-paper",
+      "distribution": "Link to research; respect publication and dataset rights. No raw participant data."
+    },
+    {
+      "title": "full-body IK",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/control-rig-full-body-ik-in-unreal-engine",
+      "routes": [
+        "motion"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "Lyra animation",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/animation-in-lyra-sample-game-in-unreal-engine",
+      "routes": [
+        "motion"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "pose warping",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/pose-warping-in-unreal-engine",
+      "routes": [
+        "motion"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "distance matching",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/distance-matching-in-unreal-engine",
+      "routes": [
+        "motion"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "AnimDynamics",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/animation-blueprint-animdynamics-in-unreal-engine",
+      "routes": [
+        "motion"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "physics-driven animation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/physics-driven-animation-in-unreal-engine",
+      "routes": [
+        "motion"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "Chaos Flesh",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/chaos-flesh-overview?lang=en-US",
+      "routes": [
+        "motion"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "animation budget",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/animation-budget-allocator-in-unreal-engine",
+      "routes": [
+        "motion"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "IK",
+      "url": "https://docs.blender.org/manual/en/5.0/animation/armatures/posing/bone_constraints/inverse_kinematics/introduction.html",
+      "routes": [
+        "motion"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "AI Game Dev Course 2027",
+      "url": "https://aigame2027.xyz/course",
+      "routes": [
+        "motion"
+      ],
+      "kind": "course",
+      "distribution": "Public interactive course reviewed Dec 29. L2/3/10/11/12 as study, not auto-install instruction."
+    },
+    {
+      "title": "foliage",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/foliage-mode-in-unreal-engine",
+      "routes": [
+        "environment"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "grass",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/grass-quick-start-in-unreal-engine",
+      "routes": [
+        "environment"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "Two Sided Foliage shading",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/shading-models-in-unreal-engine",
+      "routes": [
+        "environment"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "WPO functions",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/world-position-offset-material-functions-in-unreal-engine",
+      "routes": [
+        "environment"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "landscape technical guide",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/landscape-technical-guide-in-unreal-engine",
+      "routes": [
+        "environment"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "PCG",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/procedural-content-generation-overview-for-unreal-engine",
+      "routes": [
+        "environment"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "navigation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/navigation-system-in-unreal-engine",
+      "routes": [
+        "environment"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "physical materials",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/physical-materials-reference-for-unreal-engine",
+      "routes": [
+        "environment"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "GPU Gems grass",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-7-rendering-countless-blades-waving-grass",
+      "routes": [
+        "environment"
+      ],
+      "kind": "book-chapter",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "GPU Gems vegetation",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-iii-rendering/chapter-16-vegetation-procedural-animation-and-shading-crysis",
+      "routes": [
+        "environment"
+      ],
+      "kind": "book-chapter",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "GPU wind trees",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-i-geometry/chapter-6-gpu-generated-procedural-wind-animations-trees",
+      "routes": [
+        "environment"
+      ],
+      "kind": "book-chapter",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "Poly Haven grass",
+      "url": "https://polyhaven.com/a/grass_medium_02",
+      "routes": [
+        "environment"
+      ],
+      "kind": "licensed-asset-candidate",
+      "distribution": "CC0 candidate source, link only; confirm exact asset license and size before download."
+    },
+    {
+      "title": "leafy grass",
+      "url": "https://polyhaven.com/a/leafy_grass",
+      "routes": [
+        "environment"
+      ],
+      "kind": "licensed-asset-candidate",
+      "distribution": "CC0 candidate source, link only; confirm exact asset license and size before download."
+    },
+    {
+      "title": "forest floor",
+      "url": "https://polyhaven.com/a/forrest_ground_01",
+      "routes": [
+        "environment"
+      ],
+      "kind": "licensed-asset-candidate",
+      "distribution": "CC0 candidate source, link only; confirm exact asset license and size before download."
+    },
+    {
+      "title": "license",
+      "url": "https://polyhaven.com/en/license",
+      "routes": [
+        "environment"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "ambientCG Grass003",
+      "url": "https://ambientcg.com/view?id=Grass003",
+      "routes": [
+        "environment"
+      ],
+      "kind": "licensed-asset-candidate",
+      "distribution": "CC0 candidate source, link only; confirm exact asset license and size before download."
+    },
+    {
+      "title": "Foliage002",
+      "url": "https://ambientcg.com/view?id=Foliage002",
+      "routes": [
+        "environment"
+      ],
+      "kind": "licensed-asset-candidate",
+      "distribution": "CC0 candidate source, link only; confirm exact asset license and size before download."
+    },
+    {
+      "title": "Quaternius Stylized Nature",
+      "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+      "routes": [
+        "environment"
+      ],
+      "kind": "licensed-asset-candidate",
+      "distribution": "CC0 candidate source, link only; confirm exact asset license and size before download."
+    },
+    {
+      "title": "Ultimate Nature",
+      "url": "https://quaternius.com/packs/ultimatenature.html",
+      "routes": [
+        "environment"
+      ],
+      "kind": "licensed-asset-candidate",
+      "distribution": "CC0 candidate source, link only; confirm exact asset license and size before download."
+    },
+    {
+      "title": "UMG best practices",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/umg-best-practices-in-unreal-engine",
+      "routes": [
+        "ui"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "optimization",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/optimization-guidelines-for-umg-in-unreal-engine",
+      "routes": [
+        "ui"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "DPI scaling",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/dpi-scaling-in-unreal-engine",
+      "routes": [
+        "ui"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "safe zones",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/umg-safe-zones-in-unreal-engine",
+      "routes": [
+        "ui"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "Godot UI",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/ui/",
+      "routes": [
+        "ui"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "Xbox accessibility text",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/101",
+      "routes": [
+        "ui"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "contrast",
+      "url": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/102",
+      "routes": [
+        "ui"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "async assets",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/asynchronous-asset-loading-in-unreal-engine",
+      "routes": [
+        "streaming"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "asset manager",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-management-in-unreal-engine",
+      "routes": [
+        "streaming"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "level streaming",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/level-streaming-in-unreal-engine",
+      "routes": [
+        "streaming"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "World Partition",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/world-partition-in-unreal-engine",
+      "routes": [
+        "streaming"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "visibility/occlusion",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/visibility-and-occlusion-culling-in-unreal-engine",
+      "routes": [
+        "streaming"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "memory insights",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/memory-insights-in-unreal-engine",
+      "routes": [
+        "streaming"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "profiling",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/introduction-to-performance-profiling-and-configuration-in-unreal-engine",
+      "routes": [
+        "streaming"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "HLOD",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/world-partition-hierarchical-level-of-detail-in-unreal-engine",
+      "routes": [
+        "streaming"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "Impostor Baker",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/impostor-baker-plugin-in-unreal-engine",
+      "routes": [
+        "streaming"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "PSO precaching",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/pso-precaching-for-unreal-engine",
+      "routes": [
+        "streaming"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "Godot background loading",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/io/background_loading.html",
+      "routes": [
+        "streaming"
+      ],
+      "kind": "technical-reference",
+      "distribution": "link-only; verify terms before reuse"
+    },
+    {
+      "title": "Physically Based Rendering, fourth edition",
+      "url": "https://pbr-book.org/4ed/contents",
+      "routes": [
+        "character"
+      ],
+      "kind": "online-book",
+      "distribution": "Official free-to-read text; study reflection models, curves, scattering from hair, texture sampling. Link only."
+    },
+    {
+      "title": "The Book of Shaders",
+      "url": "https://thebookofshaders.com/",
+      "routes": [
+        "environment"
+      ],
+      "kind": "online-book",
+      "distribution": "Author's free-to-read site; copyright notice applies. Link only."
+    },
+    {
+      "title": "Anatomy and Physiology 2e",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "routes": [
+        "motion"
+      ],
+      "kind": "online-book",
+      "distribution": "Publisher's open textbook landing page; read anatomy, joints and muscles, verify current licensing before copying."
+    },
+    {
+      "title": "GPU Gems 3",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3",
+      "routes": [
+        "environment"
+      ],
+      "kind": "online-book",
+      "distribution": "NVIDIA official free online book; link only."
+    },
+    {
+      "title": "Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/contents.html",
+      "routes": [
+        "streaming"
+      ],
+      "kind": "online-book",
+      "distribution": "Author's free online edition corroborated by K-State CIS textbook list; direct crawler access was unavailable. Link only."
+    }
+  ],
+  "fixture_credit": "Original kit-created educational reference files; existing repository license scope applies."
+}

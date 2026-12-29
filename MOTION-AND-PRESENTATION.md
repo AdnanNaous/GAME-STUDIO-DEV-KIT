@@ -1,5 +1,7 @@
 # Motion and presentation — game-native, consistent, measured
 
+For detailed physical body mechanics separate from authored clips, use [embodied motion](research/EMBODIED-MOTION.md). For loading, camera hitches, offscreen animation and coherent world behavior, use [streaming and persistent world](research/STREAMING-WORLD.md); camera visibility must never determine authoritative NPC events.
+
 **Character locomotion is a dedicated mandatory route when relevant:** [Biomechanics and locomotion](BIOMECHANICS-AND-LOCOMOTION.md) defines research-before-keyframes, per-gait parameters, anatomical limits, contact-aware IK/FK, pelvis–torso/head coordination, delayed limb follow-through and automated foot-slip, joint-snap and seam tests. Use it alongside the movement acceptance below.
 
 For live or cached last-checkpoint menu backgrounds, actual hub scenes, layered fog/smoke and accurate Continue handoff, read [atmosphere and checkpoint menus](ATMOSPHERE-AND-CHECKPOINT-MENU.md). Use save-linked previews and actual verified game state, not camera-only scenery or fake loading.

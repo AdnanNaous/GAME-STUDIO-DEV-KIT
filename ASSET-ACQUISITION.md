@@ -1,5 +1,7 @@
 # Asset acquisition — autonomous, free-first, compatible
 
+Use the [Research Lab source and asset shelf](research/BOOKS-AND-ASSET-SHELF.md) and [machine-readable catalog](research/sources.json) for targeted actual learning assets and books. No blanket third-party redistribution; original small diagnostic fixtures are included instead of large packs.
+
 A capable coordinator should not ask a beginner to manually find every asset. Once authorized by the owner, inventory required assets for current checkpoint, reuse existing project/entitled assets first, then select free rights-cleared candidates and import just what makes the game better. No additional spending by default. No duplication or unnecessary massive library download. Actual computer capability and requested art quality determine batch size, not a fixed universal cap.
 
 ## Workflow

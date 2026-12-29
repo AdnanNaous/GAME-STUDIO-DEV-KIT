@@ -1,3 +1,9 @@
+# Main update — Production Research Lab and mandatory streaming architecture (2026-12-29)
+
+- Five source-backed technical routes (character sculpt/hair, embodied biomechanics and control, environment/wind, native UI, streaming and persistent world) with original SVG references, OBJ diagnostic meshes, analytic C++ motion and synthetic world/residency tests.
+- World-time/authoritative NPC state separated from residency and camera rendering; 360-degree safety ring, predictive prefetch, HLOD/impostors, cooldown, memory budgets and real hitch investigation are mandatory for applicable games.
+- Task-specific source/book/asset catalog, worker packet, and links from onboarding and relevant routes. Public source update only; native engine and legacy release ZIP unchanged.
+
 # Main update — biomechanics-driven locomotion and motion QA (2026-12-27)
 
 - Research-before-keyframes production prompt: gait parameters, anatomical rig limits, planted IK / hip-led FK recovery, pelvis–torso counter-rotation, head stabilization, shoulder/elbow/wrist overlap.

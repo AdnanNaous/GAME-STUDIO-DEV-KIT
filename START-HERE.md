@@ -1,5 +1,7 @@
 # GAME STUDIO DEV KIT — Start here
 
+**Production Research Lab (mandatory for applicable work):** [Streaming, camera-safe residency and persistent world](research/STREAMING-WORLD.md) is a first-order performance gate. [Research routes](research/README.md) cover character sculpt/hair, real body mechanics, control/physics, vegetation/wind and native game UI, with source-linked books, original visual and mesh references, isolated code tests and a small-agent handoff. Preserve engine continuity and actual playable checkpoints.
+
 **Mandatory workstation safety:** apply the [hardware safety gate](RESOURCE-MANAGEMENT.md#0-mandatory-workstation-safety-gate--ssd-memory-thermals-and-active-work) before any heavy download, import, compile, bake, render or package. One heavy job per constrained workstation; check per-volume peak space, write/resource budgets and device-specific warnings. No write/stress benchmarks or blanket cache purges. Preserve warm caches and playable checkpoints. Stop safely on critical warning or insufficient reserve. Every coordinator and worker follows this gate.
 
 **Cheap, flat, plasticky, AI-looking graphics or reflection requests:** [AAA rendering upgrade](AAA-RENDERING-UPGRADE.md) contains the complete master prompt, material/light/reflection diagnostics, engine-native fallback matrix, scalability and phone-size comparison contract. Keep the existing art, gameplay and renderer; never add blanket wetness to fake reflections. Use only when the task is visually relevant.

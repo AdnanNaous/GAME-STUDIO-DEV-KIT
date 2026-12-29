@@ -1,5 +1,7 @@
 # GAME STUDIO DEV KIT
 
+**Production Research Lab (mandatory for applicable work):** [Streaming, camera-safe residency and persistent world](research/STREAMING-WORLD.md) is a first-order performance gate. [Research routes](research/README.md) cover character sculpt/hair, real body mechanics, control/physics, vegetation/wind and native game UI, with source-linked books, original visual and mesh references, isolated code tests and a small-agent handoff. Preserve engine continuity and actual playable checkpoints.
+
 **Better character movement:** [Biomechanics and locomotion](BIOMECHANICS-AND-LOCOMOTION.md) — research-first gait design, FK/IK, anatomy, natural follow-through and automated motion QA.
 
 **Rendering rescue:** [AAA rendering upgrade](AAA-RENDERING-UPGRADE.md) — copy-ready Claude/ChatGPT/Codex prompt, renderer-specific techniques, matched before/after and real-time evidence. Current on main; release ZIP remains separately versioned.

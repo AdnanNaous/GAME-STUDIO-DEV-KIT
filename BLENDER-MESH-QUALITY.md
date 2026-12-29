@@ -1,4 +1,6 @@
 # Game-ready high-fidelity 3D: preserve the detail
+
+Read the [character craft lab](research/CHARACTER-CRAFT.md) for sculpted anatomy, retopology, hair cards, deformation stress and measurable LOD tiers. It includes original diagram and OBJ diagnostic assets, plus licensed research links.
 **Route:** asset creation, 3D art, character production, environment production, asset import, visual defects or Blender QA. Use this workflow together with the chosen project's own art direction and engine documentation. It does not change the engine, game design or visual identity.
 
 ## 1. Define the intended image before modelling
